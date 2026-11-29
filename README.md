@@ -138,6 +138,8 @@
 
 ## 文件工具
 - [OmniConvert](https://tools.sagasu.art): 免费在线文件格式和单位转换工具，100%浏览器端处理，支持94种文件转换，基于 Astro + React + FFmpeg.wasm，部署在 Cloudflare Pages。
+- [MyOnlineImages](https://myonlineimages.top): 免费纯浏览器端图片处理工具箱（零上传），支持多尺寸真二进制 Favicon `.ico` 生成、SVG 转 PNG/JPG、HEIC 转换、EXIF 隐私清除、证件照 4×6 排版与精确目标 KB 压缩。
+- [MyOnlineTools](https://myonlinetools.top): 免费免登录纯前端开发与日常工具箱（110+ 工具），涵盖 JSON Diff/转 TypeScript/转 XML、WCAG 2.1 对比度检查、cURL 转 Fetch、SVG 压缩、JWT/Cron/CIDR 与本地密码熵评估。
 
 ## 前端开发框架
 ### Web
