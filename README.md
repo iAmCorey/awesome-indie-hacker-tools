@@ -120,6 +120,7 @@
 
 
 ## 模板
+- [EdgePay Starter Kit](https://github.com/buiphucminhtam/edgepay-cloudflare-paypal): 面向非 Stripe 国家出海独立开发者的 Cloudflare Workers + Hono + D1 + PayPal Business v2 轻量收款模板，运行于 Cloudflare 免费层，附免费开源 PayPal 兼容 CSP 安全头与服务端 Capture 校验清单，完整源码一次付费 $19。
 - [Indie Hacker Toolkit](https://github.com/Wittlesus/indie-hacker-toolkit): 为独立开发者提供的5个实用规划模板，包括产品发布清单、定价计算器、竞争对手分析、用户画像和指标仪表板。付费产品，$19。
 - [Makerkit](https://makerkit.dev/): 提供多种基于Next.js的响应式模板，适用于各种应用场景。
 - [Shipfast](https://shipfa.st/): 提供多种基于Tailwind CSS的响应式模板，适用于各种应用场景。

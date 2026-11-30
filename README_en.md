@@ -125,6 +125,7 @@ Website address [Awesome Indie Hacker Tools](https://awesomeindiehacker.tools) (
 - [Supastarter](https://supastarter.com/): Offers various responsive templates based on Next.js, suitable for different application scenarios.
 - [Makerkit](https://makerkit.dev/): Offers various responsive templates based on Next.js, suitable for different application scenarios.
 - [Vibe Coding Starter Kit](https://vibecodingstarterkit.io/): AI-powered Next.js boilerplate for non-technical founders, featuring AI commands, pre-configured auth, payments, and rapid development tools.
+- [EdgePay Starter Kit](https://github.com/buiphucminhtam/edgepay-cloudflare-paypal): Lightweight Cloudflare Workers + Hono + D1 + PayPal Business v2 SaaS checkout boilerplate for indie hackers in non-Stripe countries ($0/mo Cloudflare free tier). Includes free open-source PayPal-safe CSP helper and capture validation checklist; full TypeScript kit is $19 one-time.
 
 ## Development Tools
 - [VS Code](https://code.visualstudio.com/): A free, open-source code editor developed by Microsoft. Supports multiple programming languages, debugging, Git integration, and other features, with a rich extension ecosystem.
