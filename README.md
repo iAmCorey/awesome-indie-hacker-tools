@@ -138,6 +138,7 @@
 
 ## 文件工具
 - [OmniConvert](https://tools.sagasu.art): 免费在线文件格式和单位转换工具，100%浏览器端处理，支持94种文件转换，基于 Astro + React + FFmpeg.wasm，部署在 Cloudflare Pages。
+- [Offline GIF Editor](https://offlinegifeditor.com/): 免费纯浏览器端零上传 GIF / WebP / APNG 动图编辑与格式转换工作台，内置 35 款工具（裁剪/缩放/压缩/加动态文字/视频转 GIF/精灵图），100% 本地处理免登录，适合独立开发者制作轻量演示动图。
 
 ## 前端开发框架
 ### Web
