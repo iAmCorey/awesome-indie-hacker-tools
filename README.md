@@ -278,6 +278,7 @@
 
 ## 财务税务
 - [ReceiptClaimer](https://receiptclaimer.com.au): 专为澳洲独立开发者、自由职业者和房东设计的AI税务抵扣追踪与审计核对平台，提供免费的报税计算器和收据管理工具。
+- [scorp-reasonable-comp-7203-cli](https://github.com/hanzili/scorp-reasonable-comp-7203-cli): 零依赖、100% 离线开源 Node.js CLI 工具（MIT），面向美国 S-Corp 独立开发者与一人公司，用于测算合理薪资（W-2、FICA、§199A QBI、Solo 401(k)）及 IRS Form 7203 股债税基结转。
 
 ## 统计分析
 - [Posthog](https://posthog.com/): 开源的产品分析平台，提供用户行为跟踪、漏斗分析和特性标记等功能。有免费和付费计划。
