@@ -273,6 +273,7 @@
 - [B2B SaaS 增长手册](https://github.com/Gingiris/gingiris-b2b-growth): 从 PMF 验证到生态化增长的完整操作手册，包含 HeyGen、Deel、Vercel 等标杆案例。
 - [开源项目发布营销](https://github.com/Gingiris/gingiris-opensource): GitHub Star 增长策略、开发者社区运营、开源项目营销的完整指南。
 - [ASO 与 App 冷启动](https://github.com/Gingiris/gingiris-aso-growth): 应用商店优化、UGC 运营、多平台内容策略、AI 矩阵号的完整实操手册。
+- [The Gauntlet](https://gauntlet.berkaysahin.net): 开源的创业路演模拟工具，由 5 个挑剔的 AI 买家角色在上线前挑战你的定价、安全性、上手门槛与留存设计（[GitHub](https://github.com/berkaysahin-dev/shark-tank-gauntlet)）。免费、不存储数据，支持离线模式和浏览器直连 BYOK。
 
 
 
