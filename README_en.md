@@ -280,7 +280,7 @@ Website address [Awesome Indie Hacker Tools](https://awesomeindiehacker.tools) (
 - [Kissmetrics](https://www.kissmetrics.io/): A platform focused on customer lifecycle analysis, helping optimize user acquisition and retention. Only offers paid plans.
 - [Plausible](https://plausible.io/): A lightweight, open-source website analytics tool focusing on simplicity and privacy. Offers paid hosting services starting at $9/month.
 - [Umami](https://umami.is/): A simple, fast, privacy-friendly open-source website analytics tool. Can be self-hosted for free, also offers paid hosting services.
-
+- [InstallTally](https://installtally.com/): Free app install measurement: one link per campaign and the Google Play and App Store reports themselves, with no SDK; also queryable from AI assistants over MCP. Completely free.
 
 ## SEO
 - [Next SEO](https://github.com/garmeeh/next-seo): An SEO optimization plugin for Next.js applications, simplifying the management of meta tags and JSON-LD structured data.
