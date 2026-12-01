@@ -290,7 +290,7 @@
 - [Kissmetrics](https://www.kissmetrics.io/): 专注于客户生命周期分析的平台，帮助优化用户获取和留存。仅提供付费计划。
 - [Plausible](https://plausible.io/): 轻量级、开源的网站分析工具，注重简洁和隐私。提供付费的托管服务，起价$9/月。
 - [Umami](https://umami.is/): 简单、快速、隐私友好的开源网站分析工具。可免费自托管，也提供付费的托管服务。
-
+- [InstallTally](https://installtally.com/): 免费的 App 安装来源统计工具。每个推广活动一个链接，直接读取 Google Play 和 App Store 的官方报告，无需 SDK，也可以通过 MCP 在 AI 助手中查询。完全免费。
 
 ## SEO
 - [Next SEO](https://github.com/garmeeh/next-seo): 一个用于Next.js应用的SEO优化插件，简化了元标签和JSON-LD结构化数据的管理。
