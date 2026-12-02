@@ -293,3 +293,4 @@
 - [SEMrush Writing Assistant](https://www.semrush.com/swa/): 集成到Google Docs和WordPress的SEO写作辅助工具，帮助优化内容。需SEMrush订阅。
 - [Ubersuggest](https://neilpatel.com/ubersuggest/): 由Neil Patel开发的SEO工具，提供关键词建议和内容创意。有限免费版和付费计划，起价$29/月。
 - [ogimg.xyz](https://ogimg.xyz): Open Graph图片生成API，提供10个模板、自定义品牌和URL自动抓取。免费版50张/月，付费版起价$4.90/月。
+- [Polaris](https://polarisaso.com/): 面向独立开发者的原生 macOS ASO（应用商店优化）与 Apple Search Ads 工具，支持 App Store 与 Google Play 关键词排名追踪、竞品雷达、40+ 上架预检及 152 个本地 MCP 工具。提供 7 天免费试用，付费版 $5/月起。
