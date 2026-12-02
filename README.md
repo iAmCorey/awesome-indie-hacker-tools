@@ -311,5 +311,4 @@
 - [DNS Propagation Checker](https://dns-propagation-checker.autocompany.workers.dev): 开源DNS传播检查工具，全球多节点查询DNS记录传播状态。完全免费。
 - [PageGuard](https://pageguard.org): 免费网站健康扫描工具，一键检测SEO、性能、无障碍性和最佳实践，提供AI分析报告和REST API，无需注册。
 - [WebCoreLab](https://webcorelab.com) — AI-powered 272-check SEO audit + GEO/AEO optimization for indie hackers. Free audit tier available.
-
-
+- [Polaris](https://polarisaso.com/): 面向独立开发者的原生 macOS ASO（应用商店优化）与 Apple Search Ads 工具，支持 App Store 与 Google Play 关键词排名追踪、竞品雷达、40+ 上架预检及 152 个本地 MCP 工具。提供 7 天免费试用，付费版 $5/月起。
