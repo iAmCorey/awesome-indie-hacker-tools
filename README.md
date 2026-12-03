@@ -219,6 +219,8 @@
 - [Paddle](https://www.paddle.com/): 为SaaS和软件公司提供全球支付和税务合规解决方案。
 
 
+- [SqueezyBridge](https://tools.intellifin.org/squeezy-bridge): 专为从 Lemon Squeezy 迁移至 Stripe 的独立开发者打造的 Cloudflare Worker `/v1/licenses/*` 零改包兼容网关，提供 [MIT 协议规范、离线 CSV 审计器与 Hugging Face 在线沙盒](https://huggingface.co/spaces/XiaoleiLu/squeezybridge-license-sandbox)。
+
 ## 国际化
 - [i18next](https://www.i18next.com/): 一个功能丰富的国际化框架，支持多种语言和地区。适用于各种JavaScript环境，包括浏览器和Node.js。
 - [next-intl](https://next-intl-docs.vercel.app/): 专为Next.js应用设计的国际化解决方案，提供类型安全和优化的国际化功能。
@@ -278,6 +280,7 @@
 
 ## 财务税务
 - [ReceiptClaimer](https://receiptclaimer.com.au): 专为澳洲独立开发者、自由职业者和房东设计的AI税务抵扣追踪与审计核对平台，提供免费的报税计算器和收据管理工具。
+- [IBKR-ZeroTax Wasm](https://huggingface.co/spaces/XiaoleiLu/ibkr-flex-xml-wasm-demo): 零上传纯浏览器本地 Rust WebAssembly 盈透证券 (IBKR) Flex XML 工作底稿工具，免费即时测算 FBAR 365 天峰值、CRA T1135 与 Form 8949 洗售（[MIT 开源 CLI](https://github.com/luxiaolei/ibkr-flex-xml-toolkit)）。
 
 ## 统计分析
 - [Posthog](https://posthog.com/): 开源的产品分析平台，提供用户行为跟踪、漏斗分析和特性标记等功能。有免费和付费计划。
