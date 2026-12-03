@@ -127,6 +127,9 @@
 - [Tailwind UI](https://tailwindui.com/templates): 提供多种基于Tailwind CSS的响应式模板，适用于各种应用场景。
 
 ## 开发工具
+- [Pik](https://actnow.dev/zh/pik): 原生 macOS 菜单栏取色器与调色板工具，支持任意像素取色、WCAG 对比度检测及一键复制 HEX/RGB/OKLCH/CSS 代码，提供 15 天免费试用与买断授权。
+- [AudioSmith](https://actnow.dev/zh/audiosmith): 免费开源（AGPL-3.0）的 macOS 本地离线语音工作室，支持文字转语音（TTS）、声音设计/克隆、有声书与视频配音（[GitHub](https://github.com/hehehai/AudioSmith)）。
+- [VoxtMini](https://actnow.dev/zh/voxtmini): 免费开源（Apache-2.0）的 macOS 本地语音输入、翻译与文本改写工具，在任意应用中按快捷键即可离线转写（[GitHub](https://github.com/hehehai/VoxtMini)）。
 - [VS Code](https://code.visualstudio.com/): 微软开发的免费、开源代码编辑器。支持多种编程语言、调试、Git集成等功能，拥有丰富的扩展生态系统。
 - [Cursor](https://cursor.sh/): 基于VS Code的AI增强型代码编辑器。提供代码自动补全、重构建议和解释功能。目前新用户免费使用，免费期结束后需要付费订阅。
 - [Bolt.new](https://bolt.new/): 在线代码编辑器，支持实时协作和AI辅助编码。目前免费使用
