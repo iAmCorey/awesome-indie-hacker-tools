@@ -278,6 +278,7 @@
 
 ## 财务税务
 - [ReceiptClaimer](https://receiptclaimer.com.au): 专为澳洲独立开发者、自由职业者和房东设计的AI税务抵扣追踪与审计核对平台，提供免费的报税计算器和收据管理工具。
+- [LLCformation.cc](https://llcformation.cc/): 出海开发者在美国注册 LLC 或 C-corp 的真实成本计算器：逐州列出州政府的注册费、年报费和最低税（引用各州官网原文和读取日期），加上注册代理、无 SSN 申请 EIN、每年的 5472 表，并比较各注册服务的首年和之后每年的总价。
 
 ## 统计分析
 - [Posthog](https://posthog.com/): 开源的产品分析平台，提供用户行为跟踪、漏斗分析和特性标记等功能。有免费和付费计划。
