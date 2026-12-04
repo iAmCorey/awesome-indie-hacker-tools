@@ -256,6 +256,7 @@
 - [Render](https://render.com/): 一个统一的云平台，用于构建和运行所有应用和网站。提供免费和付费计划，静态站点托管免费，其他服务起价因类型而异。
 - [Fly.io](https://fly.io/): 一个全球分布式应用平台，允许开发者在靠近用户的地方运行应用。提供有限的免费资源，付费计划按使用量计费。
 - [Github Pages](https://pages.github.com/): 一个免费的静态站点托管服务，支持Jekyll和Markdown。
+- [PreviewShip](https://previewship.com): 面向独立开发者与 AI 编程工作流的即时静态预览托管平台，支持 HTML、Markdown、PDF 及前端构建目录（dist/build/out）一键生成固定 HTTPS 预览链接，并提供 CLI 与 MCP Server。免费计划支持 1 个项目及 24 小时免注册试用，Pro 计划 $8.10/月。
 
 
 ## 产品发布推广
