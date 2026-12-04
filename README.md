@@ -278,6 +278,7 @@
 
 ## 财务税务
 - [ReceiptClaimer](https://receiptclaimer.com.au): 专为澳洲独立开发者、自由职业者和房东设计的AI税务抵扣追踪与审计核对平台，提供免费的报税计算器和收据管理工具。
+- [BoringToolsKit](https://boringtoolskit.com/): 980款免费在线浏览器计算器与换算器合集，涵盖利润率、盈亏平衡、房贷、薪资、复利及日常单位换算，无需注册登录，每个页面直接展示计算公式与假设。
 
 ## 统计分析
 - [Posthog](https://posthog.com/): 开源的产品分析平台，提供用户行为跟踪、漏斗分析和特性标记等功能。有免费和付费计划。
