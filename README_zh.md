@@ -123,6 +123,7 @@
 - [Shipfast](https://shipfa.st/): 提供多种基于Tailwind CSS的响应式模板，适用于各种应用场景。
 - [Supastarter](https://supastarter.com/): 提供多种基于Next.js的响应式模板，适用于各种应用场景。
 - [Makerkit](https://makerkit.dev/): 提供多种基于Next.js的响应式模板，适用于各种应用场景。
+- [Cachecool](https://cache.cool/): 基于现成 HTML 模板的小型企业网站建站工具，编辑文字、图片和链接后发布到子域名或自有域名。支持每页 SEO、联系表单和静态缓存，提供免费方案，也可自托管（MIT 许可）。
 
 ## 开发工具
 - [VS Code](https://code.visualstudio.com/): 微软开发的免费、开源代码编辑器。支持多种编程语言、调试、Git集成等功能，拥有丰富的扩展生态系统。

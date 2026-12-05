@@ -1,5 +1,17 @@
 export const templateLibraries = [
   {
+    title: "Cachecool",
+    category: "模板",
+    tags: ["网站建站", "自托管", "SEO"],
+    slug: "cachecool",
+    description:
+      "基于现成 HTML 模板的小型企业网站建站工具，编辑文字、图片和链接后发布到子域名或自有域名。支持每页 SEO、联系表单和静态缓存，提供免费方案，也可自托管（MIT 许可）。",
+    site: {
+      name: "Cachecool",
+      url: "https://cache.cool/",
+    },
+  },
+  {
     title: "Tailwind UI",
     category: "模板",
     tags: ["Tailwind CSS", "响应式", "多场景"],

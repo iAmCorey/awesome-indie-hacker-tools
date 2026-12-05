@@ -120,6 +120,7 @@
 
 
 ## 模板
+- [Cachecool](https://cache.cool/): 基于现成 HTML 模板的小型企业网站建站工具，编辑文字、图片和链接后发布到子域名或自有域名。支持每页 SEO、联系表单和静态缓存，提供免费方案，也可自托管（MIT 许可）。
 - [Indie Hacker Toolkit](https://github.com/Wittlesus/indie-hacker-toolkit): 为独立开发者提供的5个实用规划模板，包括产品发布清单、定价计算器、竞争对手分析、用户画像和指标仪表板。付费产品，$19。
 - [Makerkit](https://makerkit.dev/): 提供多种基于Next.js的响应式模板，适用于各种应用场景。
 - [Shipfast](https://shipfa.st/): 提供多种基于Tailwind CSS的响应式模板，适用于各种应用场景。
