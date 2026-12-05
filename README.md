@@ -217,6 +217,8 @@
 - [Paypal](https://www.paypal.com/): 广泛使用的在线支付系统，支持个人和商业账户。
 - [Lemon Squeezy](https://www.lemonsqueezy.com/): 面向数字产品的一站式支付和销售平台。
 - [Paddle](https://www.paddle.com/): 为SaaS和软件公司提供全球支付和税务合规解决方案。
+- [MoRSwitch / ls-migrate-check](https://github.com/spleyapp/ls-migrate-check): 开源免费（MIT）的 Lemon Squeezy 迁移审计 CLI 与全球 Merchant of Record（Paddle/Polar/Creem/Dodo/Stripe）费率及国家支持对比工具（`https://morswitch.netlify.app`）。
+- [SB122 Check](https://github.com/spleyapp/sb122-check): 开源免费（MIT）的加州 SB 122 SaaS 与 AI 订阅税务合规计算 CLI（$500k Nexus 阈值检测、应税与免税 IaaS/游戏 SKU 拆分评估，`https://sb122ready.netlify.app`）。
 
 
 ## 国际化
