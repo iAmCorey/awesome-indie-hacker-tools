@@ -138,6 +138,7 @@
 
 ## 文件工具
 - [OmniConvert](https://tools.sagasu.art): 免费在线文件格式和单位转换工具，100%浏览器端处理，支持94种文件转换，基于 Astro + React + FFmpeg.wasm，部署在 Cloudflare Pages。
+- [XYUtil 免费在线工具箱](https://www.xyutil.com/zh/): 550+ 纯浏览器本地运行的免费开发、SEO/站长、图片处理、AI Prompt 与商业计算工具（免注册零数据上传，支持中英双语），内置 14 个分类专题页及交互式《AI Agent 图解指南》。
 
 ## 前端开发框架
 ### Web
