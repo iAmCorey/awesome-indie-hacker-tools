@@ -277,6 +277,7 @@
 
 
 ## 财务税务
+- [ScopeQuote](https://xbtsc.com/tools/scope-quote?utm_source=github_awesome&utm_medium=referral&utm_campaign=scope-quote): 免登录的独立开发者/自由职业者交互式项目报价与在线签收单生成工具（支持可选加购项动态算价、时间戳签收印章与纯净合同 PDF 导出），提供免费核心版与 $7.9 一次性白标买断。
 - [ReceiptClaimer](https://receiptclaimer.com.au): 专为澳洲独立开发者、自由职业者和房东设计的AI税务抵扣追踪与审计核对平台，提供免费的报税计算器和收据管理工具。
 
 ## 统计分析
