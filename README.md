@@ -245,6 +245,7 @@
 - [Plunk](https://plunk.dev/): 专注于交易性和营销电子邮件的API服务。
 - [Postmark](https://postmarkapp.com/): 快速可靠的交易性电子邮件发送服务。
 - [Mailgun](https://www.mailgun.com/): 强大的电子邮件API服务，支持大规模邮件发送和追踪。
+- [BuyerNova Free Email Tools](https://buyernova.com/tools): 免费免登录的域名邮箱体检套件，支持一键检测 MX/SPF/DKIM/DMARC、生成 SPF/DMARC 记录及冷邮件送达率自检。
 
 
 
