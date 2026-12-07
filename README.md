@@ -311,5 +311,6 @@
 - [DNS Propagation Checker](https://dns-propagation-checker.autocompany.workers.dev): 开源DNS传播检查工具，全球多节点查询DNS记录传播状态。完全免费。
 - [PageGuard](https://pageguard.org): 免费网站健康扫描工具，一键检测SEO、性能、无障碍性和最佳实践，提供AI分析报告和REST API，无需注册。
 - [WebCoreLab](https://webcorelab.com) — AI-powered 272-check SEO audit + GEO/AEO optimization for indie hackers. Free audit tier available.
+- [OctoCheck](https://octocheck.ai): 免费Chrome插件，检测网站能否被ChatGPT、Perplexity和Google AI Overviews抓取、读取和引用（AI爬虫robots.txt、llms.txt、结构化数据），并给出评分和修复建议。Pro版$29/月。
 
 
