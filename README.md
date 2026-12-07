@@ -217,6 +217,7 @@
 - [Paypal](https://www.paypal.com/): 广泛使用的在线支付系统，支持个人和商业账户。
 - [Lemon Squeezy](https://www.lemonsqueezy.com/): 面向数字产品的一站式支付和销售平台。
 - [Paddle](https://www.paddle.com/): 为SaaS和软件公司提供全球支付和税务合规解决方案。
+- [Pocketsflow](https://www.pocketsflow.com/): 面向数字产品、订阅和软件许可证的一站式销售平台，作为记录商户（MoR）代缴 130+ 国家税务，支持 160+ 国家/地区提现。
 
 
 ## 国际化
