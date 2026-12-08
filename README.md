@@ -138,6 +138,8 @@
 
 ## 文件工具
 - [OmniConvert](https://tools.sagasu.art): 免费在线文件格式和单位转换工具，100%浏览器端处理，支持94种文件转换，基于 Astro + React + FFmpeg.wasm，部署在 Cloudflare Pages。
+- [KDP Cover & Bleed Preflight](https://kdp-spine-calc.pages.dev/): 开源免登录 Amazon KDP 平装书脊宽度、300-DPI 全包封面 SVG 蓝图及 PDF 出血合规检测微工具（附 [CLI/Web 源码](https://github.com/xiaomo945/kdp-spine-calculator) 与 [MCP Server](https://github.com/xiaomo945/kdp-preflight-mcp)）。
+
 
 ## 前端开发框架
 ### Web
