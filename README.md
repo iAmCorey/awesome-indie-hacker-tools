@@ -106,6 +106,7 @@
 - [Remix Icon](https://remixicon.com/): 开源的中性风格图标系统，提供2000多个图标。完全免费使用。
 - [Boxicons](https://boxicons.com/): 高质量的网页友好图标库，提供常见UI元素图标。免费使用，有付费的扩展集。
 - [Ionicons](https://ionic.io/ionicons): Ionic Framework的开源图标集，适用于Web、iOS、Android和桌面应用。完全免费使用。
+- [RBXGFX Free Gamepass Icon Pack](https://rbxgfx.com/tools/roblox-gamepass-icon-pack): 开源 CC0 1.0 协议的 512×512 圆形安全区游戏图标包（10 枚商用免署名 PNG），配套免登录浏览器尺寸与圆形裁剪检测工具（独立工具，非 Roblox 官方）。
 - [svgrepo](https://www.svgrepo.com/): 搜索、探索和编辑最适合您项目的免费图标或矢量图，使用广泛的矢量库。下载免费的SVG矢量图和图标，可用于商业用途。
 
 ## 字体库
