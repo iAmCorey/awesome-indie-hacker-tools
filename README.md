@@ -278,6 +278,8 @@
 
 ## 财务税务
 - [ReceiptClaimer](https://receiptclaimer.com.au): 专为澳洲独立开发者、自由职业者和房东设计的AI税务抵扣追踪与审计核对平台，提供免费的报税计算器和收据管理工具。
+- [Selfirm 对账单转 Excel](https://www.selfirm.com/tools/statement-converter/): 免费免登录的银行、信用卡与支付平台对账单转 Excel 工具，内置 40+ 家机构读取器（含 Mercury、Stripe、Wise、PayPal、Chase、Amex、汇丰香港、OFX/QFX 等），每张表单独输出为工作表。
+- [Selfirm 平台手续费计算器](https://www.selfirm.com/tools/platform-fee-calculator/): 纯静态浏览器工具，横向对比 Stripe、PayPal、Paddle、Lemon Squeezy 和 Shopify Payments 的实际到手金额与定价反推。
 
 ## 统计分析
 - [Posthog](https://posthog.com/): 开源的产品分析平台，提供用户行为跟踪、漏斗分析和特性标记等功能。有免费和付费计划。
