@@ -311,5 +311,6 @@
 - [DNS Propagation Checker](https://dns-propagation-checker.autocompany.workers.dev): 开源DNS传播检查工具，全球多节点查询DNS记录传播状态。完全免费。
 - [PageGuard](https://pageguard.org): 免费网站健康扫描工具，一键检测SEO、性能、无障碍性和最佳实践，提供AI分析报告和REST API，无需注册。
 - [WebCoreLab](https://webcorelab.com) — AI-powered 272-check SEO audit + GEO/AEO optimization for indie hackers. Free audit tier available.
+- [Lanesra AI](https://lanesra.ai/): 面向GEO/AEO的AI搜索分析工具，追踪ChatGPT、Gemini、Google AI和Perplexity如何描述品牌，支持每日提示词追踪、竞品对比和多市场多语言项目。付费服务，起价€60/月（不含增值税），含3天免费试用。
 
 
