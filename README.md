@@ -217,6 +217,7 @@
 - [Paypal](https://www.paypal.com/): 广泛使用的在线支付系统，支持个人和商业账户。
 - [Lemon Squeezy](https://www.lemonsqueezy.com/): 面向数字产品的一站式支付和销售平台。
 - [Paddle](https://www.paddle.com/): 为SaaS和软件公司提供全球支付和税务合规解决方案。
+- [IMBA Wallet](https://imbawallet.com/): 支持 USDT 充值的全球虚拟 Visa/Mastercard 卡（Apple Pay/Google Pay）、旅行 eSIM 及 B2B Ed25519 API/MCP 基础设施，适合出海独立开发者订阅海外 SaaS/API 服务。
 
 
 ## 国际化
