@@ -290,6 +290,7 @@
 - [Kissmetrics](https://www.kissmetrics.io/): 专注于客户生命周期分析的平台，帮助优化用户获取和留存。仅提供付费计划。
 - [Plausible](https://plausible.io/): 轻量级、开源的网站分析工具，注重简洁和隐私。提供付费的托管服务，起价$9/月。
 - [Umami](https://umami.is/): 简单、快速、隐私友好的开源网站分析工具。可免费自托管，也提供付费的托管服务。
+- [A7s](https://a7s.ai/): 为 AI Agent 时代打造的轻量级（<2KB）Rust + ClickHouse 网站统计工具，真人与 AI 爬虫分开计数，内置 41 个中英文 AI 助手识别、Stripe/Creem/Waffo/Dodo 收入归因、GSC 16 个月 4 大 SEO 机会雷达、Cloudflare 永久归档与 41 个原生 MCP 工具，支持一键导入 GA4/Plausible/Umami 历史数据。永久免费版含 5 个站点、每月 10 万真人 PV（AI 流量不计费）。
 
 
 ## SEO
