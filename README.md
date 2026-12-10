@@ -273,6 +273,7 @@
 - [B2B SaaS 增长手册](https://github.com/Gingiris/gingiris-b2b-growth): 从 PMF 验证到生态化增长的完整操作手册，包含 HeyGen、Deel、Vercel 等标杆案例。
 - [开源项目发布营销](https://github.com/Gingiris/gingiris-opensource): GitHub Star 增长策略、开发者社区运营、开源项目营销的完整指南。
 - [ASO 与 App 冷启动](https://github.com/Gingiris/gingiris-aso-growth): 应用商店优化、UGC 运营、多平台内容策略、AI 矩阵号的完整实操手册。
+- [LaunchReel](https://suyuelab.com/launchreel/?ref=awesome_list): 纯浏览器端零上传 3D 产品演示录屏工具（基于 WebCodecs 本地导出 MP4），支持 3D 透视运镜、区间变速与锚点标注。免费版支持 720p30 导出，Pro 一次性买断 $7.90。
 
 
 
