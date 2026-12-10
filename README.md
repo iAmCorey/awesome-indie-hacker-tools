@@ -138,6 +138,7 @@
 
 ## 文件工具
 - [OmniConvert](https://tools.sagasu.art): 免费在线文件格式和单位转换工具，100%浏览器端处理，支持94种文件转换，基于 Astro + React + FFmpeg.wasm，部署在 Cloudflare Pages。
+- [Paper Generator](https://paper-generator.com/): 免费在线可打印横线纸、方格纸、点阵纸、五线谱 PDF 生成工具，支持自定义间距与 A4/Letter 尺寸，无需登录。
 
 ## 前端开发框架
 ### Web
