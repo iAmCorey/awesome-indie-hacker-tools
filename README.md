@@ -245,6 +245,7 @@
 - [Plunk](https://plunk.dev/): 专注于交易性和营销电子邮件的API服务。
 - [Postmark](https://postmarkapp.com/): 快速可靠的交易性电子邮件发送服务。
 - [Mailgun](https://www.mailgun.com/): 强大的电子邮件API服务，支持大规模邮件发送和追踪。
+- [Sequenzy](https://sequenzy.com/): 面向 SaaS 的 AI 邮件营销自动化与事务性邮件平台，支持 API、MCP 和 CLI，提供免费计划。
 
 
 
