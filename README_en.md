@@ -135,6 +135,7 @@ Website address [Awesome Indie Hacker Tools](https://awesomeindiehacker.tools) (
 - [Continue](https://marketplace.visualstudio.com/items?itemName=Continue.continue): An open-source AI code assistant plugin that can be used in VSCode and JetBrains, supporting multiple LLMs including local Ollama.
 - [Codeium](https://codeium.com/): An AI-driven code completion tool, free for personal use, Pro version $12/month.
 - [Taskade](https://www.taskade.com/): An AI-native workspace platform with built-in AI agents, task management, mind mapping, and real-time team collaboration. Offers browser extensions (Chrome, Firefox, Edge). Free plan available.
+- [Cellwell for Google Sheets](https://addons.greatwork.company/sheets-text-tools): Split names and text, merge columns, change case, clean spaces, extract emails and fill random data in Sheets. Every change is previewed first and undoable. Free trial, then $15/month.
 
 ## Frontend Development Frameworks
 ### Web
