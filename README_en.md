@@ -54,7 +54,6 @@ Website address [Awesome Indie Hacker Tools](https://awesomeindiehacker.tools) (
 - [LinkedIn](https://www.linkedin.com/): A professional social network suitable for B2B product promotion and building a professional image.
 - [ProductHunt Upcoming](https://www.producthunt.com/upcoming/): Product Hunt's pre-launch section where you can accumulate interest before official launch.
 - [BetaList](https://betalist.com/): A platform focused on showcasing early-stage startup projects and products.
-- [Cotton for Indie Hackers](https://www.heycotton.app/for/indie-hackers): Chrome extension AI assistant that tests every deploy in your browser, collects what users ask on Reddit, tracks rivals' pricing and walks your launch list. Free credits, paid plans from $15/month.
 
 ## Prototyping
 - [v0](https://v0.dev/): A web-based UI design tool that supports multiple frameworks, providing real-time preview and collaboration. Currently in beta, free to use.
