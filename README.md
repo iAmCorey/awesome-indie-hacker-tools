@@ -237,6 +237,7 @@
 - [Domain.com](https://www.domain.com/): 提供多种顶级域名和网站建设工具的综合平台。
 - [Dynadot](https://www.dynadot.com/): 提供灵活的域名管理选项和批量操作功能。
 
+- [Dotslug](https://dotslug.com): 面向开发者与 AI Agent 的秒级域名与品牌用户名/句柄查重平台：并发核验 30 精选后缀与 30 平台句柄，诚实三态结果，7 家注册商零联盟中立年续费与 3 年总价，开放 Web、REST API 与托管 MCP。
 
 ## 域名邮件
 - [Cloudflare](https://www.cloudflare.com/): 提供DNS管理、CDN和邮件路由服务的网络基础设施平台。
