@@ -245,6 +245,7 @@
 - [Plunk](https://plunk.dev/): 专注于交易性和营销电子邮件的API服务。
 - [Postmark](https://postmarkapp.com/): 快速可靠的交易性电子邮件发送服务。
 - [Mailgun](https://www.mailgun.com/): 强大的电子邮件API服务，支持大规模邮件发送和追踪。
+- [FairValid](https://fairvalid.com/): 通过网页工作区或API验证已提供的电子邮件地址；需要账户，每月提供与FairMatch共享的300个免费额度，额外使用付费。
 
 
 

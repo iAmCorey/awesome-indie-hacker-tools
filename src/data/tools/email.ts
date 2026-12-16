@@ -1,5 +1,16 @@
 export const emailServices = [
   {
+    title: "FairValid",
+    category: "域名邮件",
+    tags: ["电子邮件验证", "API", "免费额度"],
+    slug: "fairvalid",
+    description: "通过网页工作区或API验证已提供的电子邮件地址；需要账户，每月提供与FairMatch共享的300个免费额度，额外使用付费。",
+    site: {
+      name: "FairValid",
+      url: "https://fairvalid.com/",
+    },
+  },
+  {
     title: "Cloudflare",
     category: "域名邮件",
     tags: ["DNS管理", "CDN", "邮件路由"],
