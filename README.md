@@ -273,6 +273,7 @@
 - [B2B SaaS 增长手册](https://github.com/Gingiris/gingiris-b2b-growth): 从 PMF 验证到生态化增长的完整操作手册，包含 HeyGen、Deel、Vercel 等标杆案例。
 - [开源项目发布营销](https://github.com/Gingiris/gingiris-opensource): GitHub Star 增长策略、开发者社区运营、开源项目营销的完整指南。
 - [ASO 与 App 冷启动](https://github.com/Gingiris/gingiris-aso-growth): 应用商店优化、UGC 运营、多平台内容策略、AI 矩阵号的完整实操手册。
+- [USPS Mail MCP](https://github.com/FlicLabs/usps-mail-mcp): 免 API Key 的美国邮政实体直邮 MCP 服务器（`https://mcpmails.com/mcp/physical`，19 个工具）与 MIT 开源 stdio CLI，支持独立开发者通过 AI Agent 发送照片明信片（$1.99）、平信（$2.49）、手写体感谢信（$5.99）、挂号信回执（$12.99）与 EDDM 社区直邮，按件走 Stripe Checkout 或 x402 Base USDC 结算。
 
 
 
