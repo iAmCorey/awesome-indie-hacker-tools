@@ -245,6 +245,7 @@
 - [Plunk](https://plunk.dev/): 专注于交易性和营销电子邮件的API服务。
 - [Postmark](https://postmarkapp.com/): 快速可靠的交易性电子邮件发送服务。
 - [Mailgun](https://www.mailgun.com/): 强大的电子邮件API服务，支持大规模邮件发送和追踪。
+- [SendMailAs](https://sendmailas.byteloop.me/): 将多个域名的来信转发到同一个 Gmail 后，可在原会话里选择域名地址，通过 Resend、Amazon SES 等服务商回复。首个自定义发件地址免费。
 
 
 
