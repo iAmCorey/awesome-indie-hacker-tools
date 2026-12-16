@@ -138,6 +138,7 @@
 
 ## 文件工具
 - [OmniConvert](https://tools.sagasu.art): 免费在线文件格式和单位转换工具，100%浏览器端处理，支持94种文件转换，基于 Astro + React + FFmpeg.wasm，部署在 Cloudflare Pages。
+- [Onyxcine PDF](https://onyxcine.com/pdf): 在线商业级 PDF 与 1200x630 Open Graph 图片生成工具，支持 Markdown、HTML、URL 与 JSON 发票/报告模板转换，提供浏览器免费版与每月 50 次免费 REST API / MCP / GitHub Action 额度，无需配置 Puppeteer 或 Chromium。
 
 ## 前端开发框架
 ### Web
