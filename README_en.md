@@ -242,6 +242,7 @@ Website address [Awesome Indie Hacker Tools](https://awesomeindiehacker.tools) (
 - [Plunk](https://plunk.dev/): An API service focused on transactional and marketing emails.
 - [Postmark](https://postmarkapp.com/): A fast and reliable transactional email sending service.
 - [Mailgun](https://www.mailgun.com/): A powerful email API service supporting large-scale email sending and tracking.
+- [FairValid](https://fairvalid.com/): Verify supplied email addresses through a web workspace or API; account required, with 300 monthly free credits shared with FairMatch before paid additional use.
 
 
 
