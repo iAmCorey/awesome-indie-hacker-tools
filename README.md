@@ -46,6 +46,8 @@
 
 
 ## 灵感获取
+
+- [LaunchFilter](https://launchfilter.com) - 收录 400+ AI/SaaS 产品发布目录与外链导航，提供实时 DR、月访问量、徽章政策筛选及 AI Agent 自动提交指南。
 - [Product Hunt](https://producthunt.com/): 一个专注于新产品发布的平台，用户可以展示自己的产品并获得社区反馈。适合各类科技产品和工具的推广。
 - [Indie Hackers](https://www.indiehackers.com/): 面向独立开发者和创业者的社区，提供经验分享、讨论和产品展示的机会。
 - [Hacker News](https://news.ycombinator.com/): 技术和创业相关的新闻聚合网站，可以提交产品链接获得曝光和讨论。
