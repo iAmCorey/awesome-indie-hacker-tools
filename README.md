@@ -256,6 +256,7 @@
 - [Render](https://render.com/): 一个统一的云平台，用于构建和运行所有应用和网站。提供免费和付费计划，静态站点托管免费，其他服务起价因类型而异。
 - [Fly.io](https://fly.io/): 一个全球分布式应用平台，允许开发者在靠近用户的地方运行应用。提供有限的免费资源，付费计划按使用量计费。
 - [Github Pages](https://pages.github.com/): 一个免费的静态站点托管服务，支持Jekyll和Markdown。
+- [AnyShare](https://anyshare.ai/): 拖入文件、文件夹或 zip，几秒内生成可分享的页面（HTML、Markdown、PDF、React 等）。分享无需注册。
 
 
 ## 产品发布推广
