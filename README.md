@@ -83,6 +83,7 @@
 - [Chakra UI](https://chakra-ui.com/): 现代化的React组件库，注重可访问性和灵活性。免费开源，提供付费的专业支持。
 - [Mantine](https://mantine.dev/): 功能丰富的React组件库，支持深色模式和自定义主题。完全免费开源。
 - [Shadcn UI](https://ui.shadcn.com/): 基于Radix UI的可复制粘贴的React组件集合。完全免费开源。
+- [Gelatin UI](https://gelatinui.com/): 可预览交互效果的 React 组件库，支持通过 shadcn CLI 按需安装。提供免费组件和付费 Pro 组件。
 - [Radix UI](https://www.radix-ui.com/): 提供低级UI原语的React组件库，注重可访问性和可定制性。免费开源。
 - [Headless UI](https://headlessui.com/): 完全无样式、灵活的UI组件集，适用于React和Vue。由Tailwind CSS团队开发，免费开源。
 - [Magic UI](https://magic.design/): 新兴的React UI库，提供现代化设计的组件。目前免费使用。
