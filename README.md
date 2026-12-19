@@ -256,6 +256,7 @@
 - [Render](https://render.com/): 一个统一的云平台，用于构建和运行所有应用和网站。提供免费和付费计划，静态站点托管免费，其他服务起价因类型而异。
 - [Fly.io](https://fly.io/): 一个全球分布式应用平台，允许开发者在靠近用户的地方运行应用。提供有限的免费资源，付费计划按使用量计费。
 - [Github Pages](https://pages.github.com/): 一个免费的静态站点托管服务，支持Jekyll和Markdown。
+- [IndiePerks](https://indieperks.dev/zh/): 独立开发者可用的云服务创业额度与免费额度清单，标注是否绑卡、超额后停服还是扣费、能否自助申请，每天自动核验。
 
 
 ## 产品发布推广
