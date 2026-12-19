@@ -107,6 +107,7 @@
 - [Boxicons](https://boxicons.com/): 高质量的网页友好图标库，提供常见UI元素图标。免费使用，有付费的扩展集。
 - [Ionicons](https://ionic.io/ionicons): Ionic Framework的开源图标集，适用于Web、iOS、Android和桌面应用。完全免费使用。
 - [svgrepo](https://www.svgrepo.com/): 搜索、探索和编辑最适合您项目的免费图标或矢量图，使用广泛的矢量库。下载免费的SVG矢量图和图标，可用于商业用途。
+- [AppIconGenerator](https://appicongenerator.org/): 免费浏览器本地应用图标生成与打包工具，一次上传即可导出 iOS Xcode (`AppIcon.appiconset` + `Contents.json`)、Android 自适应 XML (`mipmap-anydpi-v26`)、macOS、watchOS、Chrome 扩展与 Favicon/PWA ZIP 包（原图不上传、免登录），并支持可选按积分 AI 图标/Logo 生成。
 
 ## 字体库
 - [Google Fonts](https://fonts.google.com/): 谷歌提供的免费字体库，包含1000多种字体，支持超过135种语言。可通过API或下载使用。
