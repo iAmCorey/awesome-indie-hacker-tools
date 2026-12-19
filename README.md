@@ -298,6 +298,7 @@
 - [Ahrefs](https://ahrefs.com/): 强大的SEO工具平台，专注于反向链接分析、关键词研究和内容探索。付费服务，起价$99/月。
 - [SimilarWeb](https://www.similarweb.com/): 提供网站流量分析、竞争对手分析和市场研究的综合工具。有免费版和付费计划，起价$99/月。
 - [Moz Pro](https://moz.com/products/pro): 提供网站审计、排名跟踪和链接研究等SEO功能的综合工具。付费服务，起价$99/月。
+- [BoringRank](https://boringrank.com/zh): 面向独立开发者与出海 SaaS 的白帽外链与 AI SEO 工作台，内置 2,077 个实测目录库、9 重合格外链筛选、AI 辅助提交与 1/7/14/30 天外链留存+GSC 流量追踪，提供免注册在线演示与 MIT 开源验链工具（[GitHub](https://github.com/boringrank/backlink-9-layer-audit-kit)）。
 - [Google Search Console](https://search.google.com/search-console/about): 谷歌官方免费工具，帮助网站所有者监控和维护网站在谷歌搜索结果中的表现。
 - [Google Analytics](https://analytics.google.com/): 谷歌提供的免费网站分析工具，虽主要用于流量分析，但也提供有价值的SEO相关数据。
 - [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/): 强大的网站爬虫工具，用于SEO审计和分析。提供免费版（有限制）和付费版（£149/年）。
