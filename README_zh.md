@@ -133,6 +133,7 @@
 - [Continue](https://marketplace.visualstudio.com/items?itemName=Continue.continue):一个开源AI代码助手插件，可以在VSCode和JetBrains使用，支持多种LLM,其中包括本地的Ollama。
 - [Codeium](https://codeium.com/): AI驱动的代码补全工具，个人使用免费，Pro版本$12/月
 - [Taskade](https://www.taskade.com/): AI原生工作空间平台，内置AI代理、任务管理、思维导图和实时团队协作功能。提供浏览器扩展（Chrome、Firefox、Edge）。有免费计划。
+- [MixAI](https://imixai.xyz/): 付费多模型 API 网关，方便开发者在同一应用中切换模型做测试。公开目录列出每个模型支持的请求格式和计费分组。
 
 ## 前端开发框架
 ### Web
