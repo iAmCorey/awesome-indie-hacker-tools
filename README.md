@@ -55,6 +55,8 @@
 - [ProductHunt Upcoming](https://www.producthunt.com/upcoming/): Product Hunt的预发布板块，可以在正式发布前积累兴趣。
 - [BetaList](https://betalist.com/): 专注于展示早期创业项目和产品的平台。
 
+- [Verified Paid Micro-SaaS 2026](https://github.com/WooodHead/verified-paid-micro-saas-2026) - 2026 独立开发者可独立实现的真实付费微 SaaS 与浏览器插件样本数据集（MIT 开源 30 条样本与分析脚本，含实抓定价页与流量权重，完整 500 条在线预览见 [windseed.app/niche-database](https://windseed.app/niche-database)）。
+
 ## 原型设计
 - [v0](https://v0.dev/): 一个基于Web的UI设计工具，支持多种框架，提供实时预览和协作。目前处于测试阶段，免费使用。
 - [vx.dev](https://vx.dev/): 一个基于Web的UI设计工具，支持多种框架，提供实时预览和协作，v0.dev的开源替代品。完全免费开源。
