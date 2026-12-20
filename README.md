@@ -306,6 +306,7 @@
 - [Ubersuggest](https://neilpatel.com/ubersuggest/): 由Neil Patel开发的SEO工具，提供关键词建议和内容创意。有限免费版和付费计划，起价$29/月。
 - [ogimg.xyz](https://ogimg.xyz): Open Graph图片生成API，提供10个模板、自定义品牌和URL自动抓取。免费版50张/月，付费版起价$4.90/月。
 - [ShotOG](https://github.com/nicepkg/shotog): 基于 Cloudflare Workers 的 OG 图片生成 API，提供 8 种模板，50ms 渲染速度，免费 500 次/月。开源免费，支持自部署。
+- [OGCraft](https://ogcraft-46a.pages.dev/): 100% 浏览器本地 Open Graph 图片生成器与 6 平台实时链接预览工具（X/LinkedIn/Discord/Slack/iMessage/Google），支持 HTML/Next.js/Astro 元标签代码导出，免费使用无上传限制，Pro 一次性  支持 CSV 批量导出 ZIP。
 - [Redirect Checker](https://redirect-checker.autocompany.workers.dev): 开源HTTP重定向链分析工具，检测重定向循环，支持多种User-Agent。完全免费。
 - [SSL Certificate Monitor](https://ssl-certificate-monitor.autocompany.workers.dev): 开源SSL/TLS证书到期监控工具，帮助独立开发者确保证书不会过期。完全免费。
 - [DNS Propagation Checker](https://dns-propagation-checker.autocompany.workers.dev): 开源DNS传播检查工具，全球多节点查询DNS记录传播状态。完全免费。
