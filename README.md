@@ -138,6 +138,7 @@
 
 ## 文件工具
 - [OmniConvert](https://tools.sagasu.art): 免费在线文件格式和单位转换工具，100%浏览器端处理，支持94种文件转换，基于 Astro + React + FFmpeg.wasm，部署在 Cloudflare Pages。
+- [SplitImageGrid](https://splitimagegrid.com): 免费纯浏览器图像切图、Instagram 网格、多页海报打印 PDF、签证证件照排版、批量压缩至指定 KB 与本地格式转换工具（100% 本地处理零上传，支持 8 语种）。
 
 ## 前端开发框架
 ### Web
