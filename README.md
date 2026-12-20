@@ -279,6 +279,9 @@
 ## 财务税务
 - [ReceiptClaimer](https://receiptclaimer.com.au): 专为澳洲独立开发者、自由职业者和房东设计的AI税务抵扣追踪与审计核对平台，提供免费的报税计算器和收据管理工具。
 
+## 更新日志 (Changelog)
+- [PatchBeam](https://patchbeam.nvkhang96.workers.dev): 基于 Cloudflare Workers + D1 的轻量级（<8KB Shadow DOM）更新日志弹窗组件与公开版本页，支持 RSS 2.0、JSON Feed、表情互动和 GitHub Release 自动发布。提供免费版，Pro 固定 $7/月。
+
 ## 统计分析
 - [Posthog](https://posthog.com/): 开源的产品分析平台，提供用户行为跟踪、漏斗分析和特性标记等功能。有免费和付费计划。
 - [Mixpanel](https://mixpanel.com/): 强大的用户行为分析工具，支持事件跟踪、留存分析和个性化营销。提供有限的免费版和多个付费层级。
