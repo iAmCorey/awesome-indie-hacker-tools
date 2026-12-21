@@ -299,6 +299,7 @@
 - [SimilarWeb](https://www.similarweb.com/): 提供网站流量分析、竞争对手分析和市场研究的综合工具。有免费版和付费计划，起价$99/月。
 - [Moz Pro](https://moz.com/products/pro): 提供网站审计、排名跟踪和链接研究等SEO功能的综合工具。付费服务，起价$99/月。
 - [Google Search Console](https://search.google.com/search-console/about): 谷歌官方免费工具，帮助网站所有者监控和维护网站在谷歌搜索结果中的表现。
+- [SerpMCP](https://github.com/AceDataCloud/SerpMCP): 面向独立站的 Google 搜索结果查询工具，可按国家和语言检查网页、图片和新闻结果。MCP 客户端开源，搜索按用量计费。
 - [Google Analytics](https://analytics.google.com/): 谷歌提供的免费网站分析工具，虽主要用于流量分析，但也提供有价值的SEO相关数据。
 - [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/): 强大的网站爬虫工具，用于SEO审计和分析。提供免费版（有限制）和付费版（£149/年）。
 - [Yoast SEO](https://yoast.com/wordpress/plugins/seo/): 流行的WordPress SEO插件，提供内容优化建议和技术SEO设置。基础版免费，高级版€99/年。

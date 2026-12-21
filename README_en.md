@@ -289,6 +289,7 @@ Website address [Awesome Indie Hacker Tools](https://awesomeindiehacker.tools) (
 - [SimilarWeb](https://www.similarweb.com/): A comprehensive tool providing website traffic analysis, competitor analysis, and market research. Has a free version and paid plans starting at $99/month.
 - [Moz Pro](https://moz.com/products/pro): A comprehensive tool offering SEO features such as site audits, rank tracking, and link research. Paid service starting at $99/month.
 - [Google Search Console](https://search.google.com/search-console/about): Google's official free tool helping website owners monitor and maintain their site's performance in Google search results.
+- [SerpMCP](https://github.com/AceDataCloud/SerpMCP): Open-source MCP client for checking Google web, image, and news results by country and language. Searches are metered.
 - [Google Analytics](https://analytics.google.com/): A free website analytics tool provided by Google, while primarily used for traffic analysis, it also provides valuable SEO-related data.
 - [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/): A powerful website crawler tool for SEO audits and analysis. Offers a free version (with limitations) and a paid version (£149/year).
 - [Yoast SEO](https://yoast.com/wordpress/plugins/seo/): A popular WordPress SEO plugin offering content optimization suggestions and technical SEO settings. Basic version is free, premium version is €99/year.
