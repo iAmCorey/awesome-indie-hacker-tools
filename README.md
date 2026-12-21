@@ -313,3 +313,5 @@
 - [WebCoreLab](https://webcorelab.com) — AI-powered 272-check SEO audit + GEO/AEO optimization for indie hackers. Free audit tier available.
 
 
+
+- [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp): 开源（MIT）GEO/SEO 技术体检 MCP 服务器（`npx -y supaseo-mcp`），零 API 密钥本地一键检测 16 个 AI 爬虫 robots.txt 权限、llms.txt、XML Sitemap 与 SSR Meta/JSON-LD 结构，并可选接入 SupaSEO 云端 12 引擎 AI 引用追踪与竞品 GEO 对比。
