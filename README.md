@@ -55,6 +55,8 @@
 - [ProductHunt Upcoming](https://www.producthunt.com/upcoming/): Product Hunt的预发布板块，可以在正式发布前积累兴趣。
 - [BetaList](https://betalist.com/): 专注于展示早期创业项目和产品的平台。
 
+- [Complaint Radar](https://mytab0r.github.io/complaint-radar/): 从 2,155 条 App Store 1-2 星评论中提取的痛点主题排行（3 个赛道、23 个应用、28 个主题），提供免费 HTML/PDF 样例，完整报告 $29/赛道。
+
 ## 原型设计
 - [v0](https://v0.dev/): 一个基于Web的UI设计工具，支持多种框架，提供实时预览和协作。目前处于测试阶段，免费使用。
 - [vx.dev](https://vx.dev/): 一个基于Web的UI设计工具，支持多种框架，提供实时预览和协作，v0.dev的开源替代品。完全免费开源。
