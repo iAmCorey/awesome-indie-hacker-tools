@@ -311,5 +311,4 @@
 - [DNS Propagation Checker](https://dns-propagation-checker.autocompany.workers.dev): 开源DNS传播检查工具，全球多节点查询DNS记录传播状态。完全免费。
 - [PageGuard](https://pageguard.org): 免费网站健康扫描工具，一键检测SEO、性能、无障碍性和最佳实践，提供AI分析报告和REST API，无需注册。
 - [WebCoreLab](https://webcorelab.com) — AI-powered 272-check SEO audit + GEO/AEO optimization for indie hackers. Free audit tier available.
-
-
+- [LLMsReady](https://llmsready.mayleaf.dev/): 免费在线 GEO / AI 搜索优化检测工具，一键检测网站 `llms.txt` 与 14 种 AI 爬虫 `robots.txt` 规则，并自动生成 `llms.txt`（附开源 CLI）。
