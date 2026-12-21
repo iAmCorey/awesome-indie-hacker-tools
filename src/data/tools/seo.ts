@@ -66,6 +66,17 @@ export const seoTools = [
     },
   },
   {
+    title: "SerpMCP",
+    category: "SEO",
+    tags: ["MCP", "搜索结果", "地区筛选"],
+    slug: "serp-mcp",
+    description: "面向独立站的 Google 搜索结果查询工具，可按国家和语言检查网页、图片和新闻结果。MCP 客户端开源，搜索按用量计费。",
+    site: {
+      name: "SerpMCP",
+      url: "https://github.com/AceDataCloud/SerpMCP",
+    },
+  },
+  {
     title: "Google Analytics",
     category: "SEO",
     tags: ["免费", "流量分析", "用户行为"],
