@@ -264,6 +264,7 @@
 - [BetaList](https://betalist.com/): 专注于展示早期创业项目和产品的平台。
 - [v2ex](https://www.v2ex.com/): 中文技术社区，有专门的创造板块用于分享个人项目。
 - [少数派](https://sspai.com/): 面向中文用户的科技媒体，可以投稿介绍新产品。
+- [AppScreenshots](https://appscreenshots.net/): 浏览器内的 App Store 与 Google Play 截图生成器，为 iOS 和 Android 应用一键套上设备样机、添加标题文案并导出符合商店尺寸的 PNG，含免费档。
 
 
 
