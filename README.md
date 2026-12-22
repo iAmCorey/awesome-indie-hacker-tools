@@ -137,6 +137,7 @@
 - [Taskade](https://www.taskade.com/): AI原生工作空间平台，内置AI代理、任务管理、思维导图和实时团队协作功能。提供浏览器扩展（Chrome、Firefox、Edge）。有免费计划。
 
 ## 文件工具
+- [Image to Excel](https://imagetoexcel.io/) - 基于 AI 视觉版面感知的在线图片/发票/扫描件 PDF 转 Excel (.xlsx) 与 CSV 表格工具，同步提供 [Online OCR](https://imagetoexcel.io/online-ocr) 与 [Image to Text](https://imagetoexcel.io/image-to-text)。
 - [OmniConvert](https://tools.sagasu.art): 免费在线文件格式和单位转换工具，100%浏览器端处理，支持94种文件转换，基于 Astro + React + FFmpeg.wasm，部署在 Cloudflare Pages。
 
 ## 前端开发框架
