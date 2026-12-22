@@ -138,6 +138,7 @@
 
 ## 文件工具
 - [OmniConvert](https://tools.sagasu.art): 免费在线文件格式和单位转换工具，100%浏览器端处理，支持94种文件转换，基于 Astro + React + FFmpeg.wasm，部署在 Cloudflare Pages。
+- [PDFEditor.dev](https://pdfeditor.dev): 免费在线 PDF 编辑工具，100% 浏览器端处理，无需登录即可注释、合并与编辑 PDF 文件。
 
 ## 前端开发框架
 ### Web
