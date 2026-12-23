@@ -137,6 +137,8 @@
 - [Taskade](https://www.taskade.com/): AI原生工作空间平台，内置AI代理、任务管理、思维导图和实时团队协作功能。提供浏览器扩展（Chrome、Firefox、Edge）。有免费计划。
 
 ## 文件工具
+- [AI Origin Check](https://www.aiorigincheck.com): 免费纯浏览器端 C2PA Content Credentials、EXIF/IPTC/XMP 图片元数据与隐藏 Unicode 字符检测工具，无需登录，文件不上传服务器。
+- [Free Tools Menu](https://freetoolsmenu.com): 免费纯前端在线工具合集（图片压缩转换、JSON 格式化、二维码生成、字数统计、强密码与配色对比度检测），无需注册，本地处理。
 - [OmniConvert](https://tools.sagasu.art): 免费在线文件格式和单位转换工具，100%浏览器端处理，支持94种文件转换，基于 Astro + React + FFmpeg.wasm，部署在 Cloudflare Pages。
 
 ## 前端开发框架
