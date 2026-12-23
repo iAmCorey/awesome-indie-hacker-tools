@@ -241,6 +241,7 @@
 ## 域名邮件
 - [Cloudflare](https://www.cloudflare.com/): 提供DNS管理、CDN和邮件路由服务的网络基础设施平台。
 - [Zoho](https://www.zoho.com/): 提供企业级电子邮件托管和协作工具的综合套件。
+- [Free Custom Domain Email](https://freecustomdomain.email/): 为已有域名提供邮箱托管。免费公测支持 1 个域名、最多 10 个独立邮箱、500 MB 共享存储、网页邮箱和 IMAP/SMTP，公测名额有限。
 - [Resend](https://resend.com/): 为开发者设计的现代电子邮件API平台。
 - [Plunk](https://plunk.dev/): 专注于交易性和营销电子邮件的API服务。
 - [Postmark](https://postmarkapp.com/): 快速可靠的交易性电子邮件发送服务。
