@@ -238,6 +238,7 @@ Website address [Awesome Indie Hacker Tools](https://awesomeindiehacker.tools) (
 ## Domain Email
 - [Cloudflare](https://www.cloudflare.com/): A network infrastructure platform providing DNS management, CDN, and email routing services.
 - [Zoho](https://www.zoho.com/): A comprehensive suite offering enterprise-grade email hosting and collaboration tools.
+- [Free Custom Domain Email](https://freecustomdomain.email/): Hosted mailboxes for a domain you own. The free public beta includes one domain, up to 10 mailboxes, 500 MB of shared storage, webmail, and IMAP/SMTP; signup is limited.
 - [Resend](https://resend.com/): A modern email API platform designed for developers.
 - [Plunk](https://plunk.dev/): An API service focused on transactional and marketing emails.
 - [Postmark](https://postmarkapp.com/): A fast and reliable transactional email sending service.

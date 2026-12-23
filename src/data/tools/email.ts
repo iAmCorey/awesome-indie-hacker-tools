@@ -22,6 +22,17 @@ export const emailServices = [
     },
   },
   {
+    title: "Free Custom Domain Email",
+    category: "域名邮件",
+    tags: ["电子邮件托管", "自定义域名", "IMAP/SMTP"],
+    slug: "free-custom-domain-email",
+    description: "为已有域名提供邮箱托管。免费公测支持 1 个域名、最多 10 个独立邮箱、500 MB 共享存储、网页邮箱和 IMAP/SMTP，公测名额有限。",
+    site: {
+      name: "Free Custom Domain Email",
+      url: "https://freecustomdomain.email/",
+    },
+  },
+  {
     title: "Resend",
     category: "域名邮件",
     tags: ["开发者", "现代API", "电子邮件"],
