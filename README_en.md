@@ -256,6 +256,7 @@ Website address [Awesome Indie Hacker Tools](https://awesomeindiehacker.tools) (
 
 
 ## Product Launch and Promotion
+- [traxy](https://traxy.ai): AI GTM engine for B2B teams. Find B2B leads, run ICP prospecting MCP workflows (`https://api.traxy.ai/api/v1/mcp`), and automate LinkedIn and email outbound. Open-source plugin and CLI: [traxy-ai/traxy-plugin](https://github.com/traxy-ai/traxy-plugin).
 - [Product Hunt](https://producthunt.com/): A platform focused on new product launches where users can showcase their products and receive community feedback. Suitable for promoting various tech products and tools.
 - [Indie Hackers](https://www.indiehackers.com/): A community for independent developers and entrepreneurs, providing opportunities for sharing experiences, discussions, and product showcases.
 - [Hacker News](https://news.ycombinator.com/): A tech and startup-related news aggregation website where you can submit product links for exposure and discussion.
