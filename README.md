@@ -139,6 +139,7 @@
 ## 文件工具
 - [OmniConvert](https://tools.sagasu.art): 免费在线文件格式和单位转换工具，100%浏览器端处理，支持94种文件转换，基于 Astro + React + FFmpeg.wasm，部署在 Cloudflare Pages。
 
+- [DevBox](https://jake1266.github.io/devbox/): 免费、零依赖的浏览器端前端开发工具箱，支持 JSON 格式化/压缩/排序、时间戳转换、Base64/URL 编解码、SHA 哈希、颜色换算与 UUID 生成，纯本地计算无需安装。
 ## 前端开发框架
 ### Web
 - [React](https://reactjs.org/): 基于JavaScript的框架，用于构建用户界面的灵活库
