@@ -138,6 +138,7 @@
 
 ## 文件工具
 - [OmniConvert](https://tools.sagasu.art): 免费在线文件格式和单位转换工具，100%浏览器端处理，支持94种文件转换，基于 Astro + React + FFmpeg.wasm，部署在 Cloudflare Pages。
+- [PDF Redaction & Metadata Leak Checker](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/): MIT 开源免费 PDF 涂黑脱敏漏字与元数据检测工具，100% 浏览器端本地运行（零上传、免注册），适合独立开发者与团队发布文档前自查隐藏文本与敏感元数据。
 
 ## 前端开发框架
 ### Web
