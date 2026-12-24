@@ -90,6 +90,7 @@
 - [Framer Motion](https://www.framer.com/motion/): 强大的React动画库。免费开源。
 - [Storybook](https://storybook.js.org/): UI组件开发环境，支持多种前端框架。核心功能免费开源，有付费的云服务。
 - [Aceternity UI](https://ui.aceternity.com/): 新兴的Tailwind CSS组件库，提供现代化和动画丰富的UI组件。目前免费使用。
+- [HeroUI Editor](https://heroui-editor.tszones.com/): 基于 Lexical 的 React 富文本块编辑器，工具栏、菜单和对话框用 HeroUI v3 组件，支持表格、评论、修改建议和 Markdown/HTML，核心 MIT 开源免费；另有可选的一次性付费整页 Pro 版。
 
 
 
