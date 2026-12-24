@@ -138,6 +138,7 @@
 
 ## 文件工具
 - [OmniConvert](https://tools.sagasu.art): 免费在线文件格式和单位转换工具，100%浏览器端处理，支持94种文件转换，基于 Astro + React + FFmpeg.wasm，部署在 Cloudflare Pages。
+- [NOVIP](https://novip.site): 约100个免费在线工具（PDF合并转换、图片/证件照压缩、Excel与文本处理、JSON/SQL等开发小工具），免登录、无会员、无水印，文件主要在浏览器本地处理，适合独立开发者日常文件与文档处理。
 
 ## 前端开发框架
 ### Web
