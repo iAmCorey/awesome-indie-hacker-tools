@@ -290,6 +290,7 @@
 - [Kissmetrics](https://www.kissmetrics.io/): 专注于客户生命周期分析的平台，帮助优化用户获取和留存。仅提供付费计划。
 - [Plausible](https://plausible.io/): 轻量级、开源的网站分析工具，注重简洁和隐私。提供付费的托管服务，起价$9/月。
 - [Umami](https://umami.is/): 简单、快速、隐私友好的开源网站分析工具。可免费自托管，也提供付费的托管服务。
+- [Appcanto](https://appcanto.com/en): 面向独立开发者的应用收益仪表盘，整合 App Store、Google Play、AdMob、AdSense 收入、结算日与关键词排名，支持远程 MCP。提供1个应用免费版，付费起价$2.99/月。
 
 
 ## SEO
