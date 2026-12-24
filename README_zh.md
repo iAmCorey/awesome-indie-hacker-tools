@@ -264,6 +264,7 @@
 - [BetaList](https://betalist.com/): 专注于展示早期创业项目和产品的平台。
 - [v2ex](https://www.v2ex.com/): 中文技术社区，有专门的创造板块用于分享个人项目。
 - [少数派](https://sspai.com/): 面向中文用户的科技媒体，可以投稿介绍新产品。
+- [ShotLocale Studio](https://shotlocale-studio.apps.grok.bot/): 浏览器内制作 App Store 与 Google Play 多语言商店截图的工具，所有页面和语言的标题文案通过 CSV 矩阵导入导出，自动标出超出文本框的标题，并按语言和设备尺寸导出 ZIP。有免费档，Pro 为一次性 $19。
 
 
 

@@ -266,6 +266,7 @@ Website address [Awesome Indie Hacker Tools](https://awesomeindiehacker.tools) (
 - [BetaList](https://betalist.com/): A platform focused on showcasing early-stage startup projects and products.
 - [v2ex](https://www.v2ex.com/): A Chinese tech community with a dedicated section for sharing personal projects.
 - [少数派](https://sspai.com/): A tech media platform for Chinese users where you can submit articles introducing new products.
+- [ShotLocale Studio](https://shotlocale-studio.apps.grok.bot/): Browser tool for localized App Store and Google Play screenshots. Copy for every screen and language moves in and out through a CSV matrix, headlines that run past their box are flagged, and exports come as a ZIP by locale and device. Free tier available; Pro is a one-time $19.
 
 
 
