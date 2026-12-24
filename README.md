@@ -273,6 +273,7 @@
 - [B2B SaaS 增长手册](https://github.com/Gingiris/gingiris-b2b-growth): 从 PMF 验证到生态化增长的完整操作手册，包含 HeyGen、Deel、Vercel 等标杆案例。
 - [开源项目发布营销](https://github.com/Gingiris/gingiris-opensource): GitHub Star 增长策略、开发者社区运营、开源项目营销的完整指南。
 - [ASO 与 App 冷启动](https://github.com/Gingiris/gingiris-aso-growth): 应用商店优化、UGC 运营、多平台内容策略、AI 矩阵号的完整实操手册。
+- [ShotLocale Studio](https://shotlocale-studio.apps.grok.bot/): 浏览器内制作 App Store 与 Google Play 多语言商店截图的工具，所有页面和语言的标题文案通过 CSV 矩阵导入导出，自动标出超出文本框的标题，并按语言和设备尺寸导出 ZIP。有免费档，Pro 为一次性 $19。
 
 
 
