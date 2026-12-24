@@ -311,5 +311,6 @@
 - [DNS Propagation Checker](https://dns-propagation-checker.autocompany.workers.dev): 开源DNS传播检查工具，全球多节点查询DNS记录传播状态。完全免费。
 - [PageGuard](https://pageguard.org): 免费网站健康扫描工具，一键检测SEO、性能、无障碍性和最佳实践，提供AI分析报告和REST API，无需注册。
 - [WebCoreLab](https://webcorelab.com) — AI-powered 272-check SEO audit + GEO/AEO optimization for indie hackers. Free audit tier available.
+- [RivalBrief](https://kentsmallt.github.io/rivalbrief/): 免费的竞品定位与定价分析工具，输入自己的落地页和最多 3 个竞品页面，对比定价、CTA、社会证明和定位，列出页面待改进之处，并为每个竞品生成销售 battlecard。支持 Markdown、HTML、JSON、CSV 导出，另有 MIT 开源 Python CLI。
 
 
