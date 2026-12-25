@@ -135,6 +135,7 @@ Website address [Awesome Indie Hacker Tools](https://awesomeindiehacker.tools) (
 - [Continue](https://marketplace.visualstudio.com/items?itemName=Continue.continue): An open-source AI code assistant plugin that can be used in VSCode and JetBrains, supporting multiple LLMs including local Ollama.
 - [Codeium](https://codeium.com/): An AI-driven code completion tool, free for personal use, Pro version $12/month.
 - [Taskade](https://www.taskade.com/): An AI-native workspace platform with built-in AI agents, task management, mind mapping, and real-time team collaboration. Offers browser extensions (Chrome, Firefox, Edge). Free plan available.
+- [Geocode & Map Addresses by Great Work](https://addons.greatwork.company/sheets-geocode): Geocode a whole column of addresses in Google Sheets with no API key. Get latitude, longitude, drive times and a map of your rows. Free trial, then $9.99 a month or $79 a year. No-match rows are free.
 
 ## Frontend Development Frameworks
 ### Web
