@@ -139,6 +139,8 @@
 ## 文件工具
 - [OmniConvert](https://tools.sagasu.art): 免费在线文件格式和单位转换工具，100%浏览器端处理，支持94种文件转换，基于 Astro + React + FFmpeg.wasm，部署在 Cloudflare Pages。
 
+- [9RouterX](https://9routerx.yanstd.dev/): 开源单文件 Go 语言自托管 LLM 网关与 Token 节省工具，内置仪表板，支持 416 个提供商和 248 个免费模型
+
 ## 前端开发框架
 ### Web
 - [React](https://reactjs.org/): 基于JavaScript的框架，用于构建用户界面的灵活库

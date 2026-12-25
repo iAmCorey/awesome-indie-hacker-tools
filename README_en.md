@@ -136,6 +136,8 @@ Website address [Awesome Indie Hacker Tools](https://awesomeindiehacker.tools) (
 - [Codeium](https://codeium.com/): An AI-driven code completion tool, free for personal use, Pro version $12/month.
 - [Taskade](https://www.taskade.com/): An AI-native workspace platform with built-in AI agents, task management, mind mapping, and real-time team collaboration. Offers browser extensions (Chrome, Firefox, Edge). Free plan available.
 
+- [9RouterX](https://9routerx.yanstd.dev/): Open-source single-binary Go LLM gateway and token saver with an embedded dashboard, routing across 416 provider entries and 248 free models
+
 ## Frontend Development Frameworks
 ### Web
 - [React](https://reactjs.org/): A JavaScript-based framework, a flexible library for building user interfaces
