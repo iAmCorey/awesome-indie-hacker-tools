@@ -125,6 +125,7 @@
 - [Shipfast](https://shipfa.st/): 提供多种基于Tailwind CSS的响应式模板，适用于各种应用场景。
 - [Supastarter](https://supastarter.com/): 提供多种基于Next.js的响应式模板，适用于各种应用场景。
 - [Tailwind UI](https://tailwindui.com/templates): 提供多种基于Tailwind CSS的响应式模板，适用于各种应用场景。
+- [okship](https://github.com/okship-hq/okship): MIT 开源免费的 AI 原生 Next.js 16 SaaS 全栈脚手架与 CLI/MCP 工具，一条命令生成登录、4 大出海支付（Stripe/Lemon Squeezy/Paddle/Creem）、AI 积分流式计费与 100 分上线审计。
 
 ## 开发工具
 - [VS Code](https://code.visualstudio.com/): 微软开发的免费、开源代码编辑器。支持多种编程语言、调试、Git集成等功能，拥有丰富的扩展生态系统。
