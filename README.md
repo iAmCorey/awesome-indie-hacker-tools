@@ -217,6 +217,7 @@
 - [Paypal](https://www.paypal.com/): 广泛使用的在线支付系统，支持个人和商业账户。
 - [Lemon Squeezy](https://www.lemonsqueezy.com/): 面向数字产品的一站式支付和销售平台。
 - [Paddle](https://www.paddle.com/): 为SaaS和软件公司提供全球支付和税务合规解决方案。
+- [eBay Fee Calculator](https://ebay-fee-calculator-xi.vercel.app/): 免费计算 eBay 按类目的成交费（多数类目 13.6% + $0.40）和每单实际到手金额，免注册，另有 Poshmark/Mercari/Shopify 费用页。
 
 
 ## 国际化
