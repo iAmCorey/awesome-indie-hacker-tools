@@ -214,6 +214,7 @@
 
 ## 支付
 - [Stripe](https://stripe.com/): 全面的在线支付处理平台，支持多种支付方式和货币。
+- [Stripe Fee Calculator](https://stripe-fee-calculator-six.vercel.app/): 免费的 Stripe 手续费计算器，输入金额即可看到手续费、到手金额和实际费率，也能反算想净收某个金额应该收多少钱，无需注册。
 - [Paypal](https://www.paypal.com/): 广泛使用的在线支付系统，支持个人和商业账户。
 - [Lemon Squeezy](https://www.lemonsqueezy.com/): 面向数字产品的一站式支付和销售平台。
 - [Paddle](https://www.paddle.com/): 为SaaS和软件公司提供全球支付和税务合规解决方案。
