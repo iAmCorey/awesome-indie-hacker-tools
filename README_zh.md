@@ -134,6 +134,8 @@
 - [Codeium](https://codeium.com/): AI驱动的代码补全工具，个人使用免费，Pro版本$12/月
 - [Taskade](https://www.taskade.com/): AI原生工作空间平台，内置AI代理、任务管理、思维导图和实时团队协作功能。提供浏览器扩展（Chrome、Firefox、Edge）。有免费计划。
 
+- [9RouterX](https://9routerx.yanstd.dev/): 开源单文件 Go 语言自托管 LLM 网关与 Token 节省工具，内置仪表板，支持 416 个提供商和 248 个免费模型
+
 ## 前端开发框架
 ### Web
 - [React](https://reactjs.org/): 基于JavaScript的框架，用于构建用户界面的灵活库
