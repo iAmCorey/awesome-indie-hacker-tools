@@ -278,6 +278,7 @@
 
 ## 财务税务
 - [ReceiptClaimer](https://receiptclaimer.com.au): 专为澳洲独立开发者、自由职业者和房东设计的AI税务抵扣追踪与审计核对平台，提供免费的报税计算器和收据管理工具。
+- [Miracle Tools](https://miracletools.studio/free/): 面向自由职业者与跨境卖家的免费在线计算器集合，含定金比例、逾期滞纳金、1688 采购到岸成本等工具，打开即用、免注册，另有可选的付费模板包。
 
 ## 统计分析
 - [Posthog](https://posthog.com/): 开源的产品分析平台，提供用户行为跟踪、漏斗分析和特性标记等功能。有免费和付费计划。
