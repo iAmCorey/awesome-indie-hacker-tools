@@ -279,6 +279,9 @@
 ## 财务税务
 - [ReceiptClaimer](https://receiptclaimer.com.au): 专为澳洲独立开发者、自由职业者和房东设计的AI税务抵扣追踪与审计核对平台，提供免费的报税计算器和收据管理工具。
 
+## 定价与财务
+- [Tieronomy](https://tieronomy.pages.dev/tools/): 免费的 AI/SaaS 定价与利润计算器合集：AI token 成本与毛利、LTV:CAC、3 档套餐对比、churn 与 NRR、AI 积分定价。无需注册，在浏览器本地运行。
+
 ## 统计分析
 - [Posthog](https://posthog.com/): 开源的产品分析平台，提供用户行为跟踪、漏斗分析和特性标记等功能。有免费和付费计划。
 - [Mixpanel](https://mixpanel.com/): 强大的用户行为分析工具，支持事件跟踪、留存分析和个性化营销。提供有限的免费版和多个付费层级。
