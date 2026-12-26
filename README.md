@@ -278,6 +278,7 @@
 
 ## 财务税务
 - [ReceiptClaimer](https://receiptclaimer.com.au): 专为澳洲独立开发者、自由职业者和房东设计的AI税务抵扣追踪与审计核对平台，提供免费的报税计算器和收据管理工具。
+- [Etsy Fee Calculator](https://etsy-fee-calculator-six.vercel.app/): 免费的 Etsy 卖家费用计算器，逐项算上架费、6.5% 交易费、支付处理费与 Offsite Ads 广告费，并给出每单利润、利润率与保本价，无需注册。
 
 ## 统计分析
 - [Posthog](https://posthog.com/): 开源的产品分析平台，提供用户行为跟踪、漏斗分析和特性标记等功能。有免费和付费计划。
