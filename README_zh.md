@@ -264,6 +264,7 @@
 - [BetaList](https://betalist.com/): 专注于展示早期创业项目和产品的平台。
 - [v2ex](https://www.v2ex.com/): 中文技术社区，有专门的创造板块用于分享个人项目。
 - [少数派](https://sspai.com/): 面向中文用户的科技媒体，可以投稿介绍新产品。
+- [Duomika](https://duomika.com/): 100%无广告的AI互动网页实验室与免费出海托管平台，支持10秒免备案发布单文件HTML5小游戏、互动玩具、物理/音频模拟器与离线微应用（335+在线作品），内置AI盲测擂台与官方Remote MCP，可直接从Claude Code/Codex/Cursor一键发布。
 
 
 
