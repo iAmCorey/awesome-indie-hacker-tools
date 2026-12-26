@@ -165,6 +165,7 @@
 - [wxt](https://wxt.dev/): 一个基于Chrome扩展程序的框架，用于构建Chrome插件
 
 
+- [Design Context](https://neocortexai.in/design-context) - 从任意网页一键提取 DESIGN.md 设计规范、颜色/字体 Token 与 Tailwind v4 变量的 Chrome 插件。
 
 ## 后端开发框架
 - [Nest.js](https://nestjs.com/): 一个基于Node.js的框架，用于构建服务器端应用
