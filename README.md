@@ -290,6 +290,7 @@
 - [Kissmetrics](https://www.kissmetrics.io/): 专注于客户生命周期分析的平台，帮助优化用户获取和留存。仅提供付费计划。
 - [Plausible](https://plausible.io/): 轻量级、开源的网站分析工具，注重简洁和隐私。提供付费的托管服务，起价$9/月。
 - [Umami](https://umami.is/): 简单、快速、隐私友好的开源网站分析工具。可免费自托管，也提供付费的托管服务。
+- [DotRelay](https://dotrelay.app/): 轻量级无 Cookie 网站分析工具（1.8 KB，运行在 Cloudflare Edge），支持 AI 编程代理一键接入与托管 MCP 查询，并内置 Meta CAPI / TikTok Events API 服务端转化回传。提供免费版（每 30 天 50,000 事件）和付费计划（$4/30 天起）。
 
 
 ## SEO
