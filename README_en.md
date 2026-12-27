@@ -135,6 +135,7 @@ Website address [Awesome Indie Hacker Tools](https://awesomeindiehacker.tools) (
 - [Continue](https://marketplace.visualstudio.com/items?itemName=Continue.continue): An open-source AI code assistant plugin that can be used in VSCode and JetBrains, supporting multiple LLMs including local Ollama.
 - [Codeium](https://codeium.com/): An AI-driven code completion tool, free for personal use, Pro version $12/month.
 - [Taskade](https://www.taskade.com/): An AI-native workspace platform with built-in AI agents, task management, mind mapping, and real-time team collaboration. Offers browser extensions (Chrome, Firefox, Edge). Free plan available.
+- [SoloOps AI Pack](https://soloops-ai-pack.vercel.app): 12 importable n8n v1 workflows for solo founders, plus a least-privilege MCP policy file and an offline ROI calculator. Every workflow ships inactive (active: false) and uses environment variables instead of hardcoded secrets. Paid, $39 one-time.
 
 ## Frontend Development Frameworks
 ### Web
