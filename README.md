@@ -277,6 +277,7 @@
 
 
 ## 财务税务
+- [My State Paycheck](https://mystatepaycheck.com/): 按美国各州、税前年薪和发薪周期估算每次到手工资，方便兼有受雇收入的独立开发者比较不同州的薪资方案。
 - [ReceiptClaimer](https://receiptclaimer.com.au): 专为澳洲独立开发者、自由职业者和房东设计的AI税务抵扣追踪与审计核对平台，提供免费的报税计算器和收据管理工具。
 
 ## 统计分析
