@@ -256,6 +256,7 @@
 - [Render](https://render.com/): 一个统一的云平台，用于构建和运行所有应用和网站。提供免费和付费计划，静态站点托管免费，其他服务起价因类型而异。
 - [Fly.io](https://fly.io/): 一个全球分布式应用平台，允许开发者在靠近用户的地方运行应用。提供有限的免费资源，付费计划按使用量计费。
 - [Github Pages](https://pages.github.com/): 一个免费的静态站点托管服务，支持Jekyll和Markdown。
+- [NoctHost](https://nocthost.com/nocthost-cloud): 按小时计费的欧洲NVMe云服务器与多云VPS平台，统一账号和API管理多厂商节点，支持信用卡与加密货币预付费。
 
 
 ## 产品发布推广
