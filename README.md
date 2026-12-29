@@ -278,6 +278,7 @@
 
 ## 财务税务
 - [ReceiptClaimer](https://receiptclaimer.com.au): 专为澳洲独立开发者、自由职业者和房东设计的AI税务抵扣追踪与审计核对平台，提供免费的报税计算器和收据管理工具。
+- [Coupang 韩国财税对账插件](https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb?utm_source=github&utm_medium=directory&utm_campaign=iamcorey_indie_tools_20261229): 面向韩国跨境卖家与独立开发者的本地优先 Chrome 扩展，一键清洗 Coupang 采购与分离配送明细并校验 HomeTax/더존 Smart A 记账导入（附 [5秒脱敏沙盒与桥接校验器](https://github.com/ldc861117/coupang-reconciler-site/releases/tag/v1.3.2)）。
 
 ## 统计分析
 - [Posthog](https://posthog.com/): 开源的产品分析平台，提供用户行为跟踪、漏斗分析和特性标记等功能。有免费和付费计划。
