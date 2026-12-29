@@ -138,6 +138,7 @@
 
 ## 文件工具
 - [OmniConvert](https://tools.sagasu.art): 免费在线文件格式和单位转换工具，100%浏览器端处理，支持94种文件转换，基于 Astro + React + FFmpeg.wasm，部署在 Cloudflare Pages。
+- [PhotoToLaser](https://www.phototolaser.com): 免费在线激光雕刻照片与 16-bit 3D 浮雕深度图转换工具，100% 浏览器端 Canvas 本地计算零上传，支持 1-bit Jarvis 抖动、黑板岩/氧化铝自动反相与 LightBurn Pass-Through 导出。
 
 ## 前端开发框架
 ### Web
