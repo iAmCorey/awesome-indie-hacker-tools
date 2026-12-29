@@ -135,6 +135,7 @@ Website address [Awesome Indie Hacker Tools](https://awesomeindiehacker.tools) (
 - [Continue](https://marketplace.visualstudio.com/items?itemName=Continue.continue): An open-source AI code assistant plugin that can be used in VSCode and JetBrains, supporting multiple LLMs including local Ollama.
 - [Codeium](https://codeium.com/): An AI-driven code completion tool, free for personal use, Pro version $12/month.
 - [Taskade](https://www.taskade.com/): An AI-native workspace platform with built-in AI agents, task management, mind mapping, and real-time team collaboration. Offers browser extensions (Chrome, Firefox, Edge). Free plan available.
+- [TranscriptFeed](https://transcriptfeed.com): YouTube transcript, metadata, channel, playlist, search, and comment REST API with an official hosted MCP server (`io.github.transcriptfeed/transcriptfeed-mcp`), Dify Marketplace plugin, n8n community node, and Go/Python/TS SDKs. Supports chapter-aware RAG chunking, synchronous 100-video batches, opt-in Whisper STT, and 0-credit RSS lookups. 100 free trial credits on sign-up, non-expiring packs from $10.
 
 ## Frontend Development Frameworks
 ### Web

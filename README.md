@@ -135,6 +135,7 @@
 - [Continue](https://marketplace.visualstudio.com/items?itemName=Continue.continue):一个开源AI代码助手插件，可以在VSCode和JetBrains使用，支持多种LLM,其中包括本地的Ollama。
 - [Codeium](https://codeium.com/): AI驱动的代码补全工具，个人使用免费，Pro版本$12/月
 - [Taskade](https://www.taskade.com/): AI原生工作空间平台，内置AI代理、任务管理、思维导图和实时团队协作功能。提供浏览器扩展（Chrome、Firefox、Edge）。有免费计划。
+- [TranscriptFeed](https://transcriptfeed.com): YouTube 字幕、元数据、频道、播放列表、搜索与评论 REST API，提供官方托管 MCP 服务器（`io.github.transcriptfeed/transcriptfeed-mcp`）、Dify 插件、n8n 社区节点及 Go/Python/TS SDK。支持章节感知 RAG 分块、100 视频同步批量提取、可选 Whisper STT 及 0 积分 RSS 查询。注册赠 100 试用积分，按量包 $10 起且永不过期。
 
 ## 文件工具
 - [OmniConvert](https://tools.sagasu.art): 免费在线文件格式和单位转换工具，100%浏览器端处理，支持94种文件转换，基于 Astro + React + FFmpeg.wasm，部署在 Cloudflare Pages。
