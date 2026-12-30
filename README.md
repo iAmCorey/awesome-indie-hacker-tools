@@ -273,11 +273,13 @@
 - [B2B SaaS 增长手册](https://github.com/Gingiris/gingiris-b2b-growth): 从 PMF 验证到生态化增长的完整操作手册，包含 HeyGen、Deel、Vercel 等标杆案例。
 - [开源项目发布营销](https://github.com/Gingiris/gingiris-opensource): GitHub Star 增长策略、开发者社区运营、开源项目营销的完整指南。
 - [ASO 与 App 冷启动](https://github.com/Gingiris/gingiris-aso-growth): 应用商店优化、UGC 运营、多平台内容策略、AI 矩阵号的完整实操手册。
+- [SnapApp Store Pictures (app-store-screenshots)](https://snapapp.im/app-store-screenshots): App Store 与 Google Play 80语言出海应用截图自动生成工具，内置 iPhone Duo (2007x2853 / 1398x2034) 全尺寸、CJK/RTL 排版、Fastlane 插件与 MCP 服务器，免费预览与审核校验，买断制无订阅。
 
 
 
 ## 财务税务
 - [ReceiptClaimer](https://receiptclaimer.com.au): 专为澳洲独立开发者、自由职业者和房东设计的AI税务抵扣追踪与审计核对平台，提供免费的报税计算器和收据管理工具。
+- [LLCformation.cc](https://llcformation.cc/): 出海开发者在美国注册 LLC 或 C-corp 的真实成本计算器：逐州列出州政府的注册费、年报费和最低税（引用各州官网原文和读取日期），加上注册代理、无 SSN 申请 EIN、每年的 5472 表，并比较各注册服务的首年和之后每年的总价。
 
 ## 统计分析
 - [Posthog](https://posthog.com/): 开源的产品分析平台，提供用户行为跟踪、漏斗分析和特性标记等功能。有免费和付费计划。
