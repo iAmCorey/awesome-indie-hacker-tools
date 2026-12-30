@@ -256,6 +256,7 @@ Website address [Awesome Indie Hacker Tools](https://awesomeindiehacker.tools) (
 
 
 ## Product Launch and Promotion
+- [Altworthy](https://altworthy.com/submit): List an independent product for free so people leaving Big Tech can compare its pricing, license and ownership.
 - [Product Hunt](https://producthunt.com/): A platform focused on new product launches where users can showcase their products and receive community feedback. Suitable for promoting various tech products and tools.
 - [Indie Hackers](https://www.indiehackers.com/): A community for independent developers and entrepreneurs, providing opportunities for sharing experiences, discussions, and product showcases.
 - [Hacker News](https://news.ycombinator.com/): A tech and startup-related news aggregation website where you can submit product links for exposure and discussion.
