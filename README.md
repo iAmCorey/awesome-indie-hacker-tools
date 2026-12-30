@@ -217,6 +217,7 @@
 - [Paypal](https://www.paypal.com/): 广泛使用的在线支付系统，支持个人和商业账户。
 - [Lemon Squeezy](https://www.lemonsqueezy.com/): 面向数字产品的一站式支付和销售平台。
 - [Paddle](https://www.paddle.com/): 为SaaS和软件公司提供全球支付和税务合规解决方案。
+- [ChargebackDesk](https://thechargebackdesk.com): 面向 Stripe 商家的拒付（Chargeback）与争议应对工具，提供免费的争议回复构建器、Visa/Mastercard/Amex/Stripe 原因代码参考库及远程 MCP 服务。
 
 
 ## 国际化
