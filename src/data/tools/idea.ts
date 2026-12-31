@@ -86,5 +86,16 @@ export const ideaTools = [
       name: "BetaList",
       url: "https://betalist.com/",
     },
+  },
+  {
+    title: "CID Insights",
+    category: "灵感获取",
+    tags: ["独立开发", "竞品调研", "数据分析"],
+    slug: "cid-insights",
+    description: "基于 4,805 个中国独立开发项目的产品方向、技术栈与商业化统计研究站，支持 50 张交互式图表及按具体任务痛点检索真实竞品。",
+    site: {
+      name: "CID Insights",
+      url: "https://cidinsight.cn/",
+    },
   }
 ];
