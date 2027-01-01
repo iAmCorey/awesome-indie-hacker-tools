@@ -54,6 +54,7 @@ Website address [Awesome Indie Hacker Tools](https://awesomeindiehacker.tools) (
 - [LinkedIn](https://www.linkedin.com/): A professional social network suitable for B2B product promotion and building a professional image.
 - [ProductHunt Upcoming](https://www.producthunt.com/upcoming/): Product Hunt's pre-launch section where you can accumulate interest before official launch.
 - [BetaList](https://betalist.com/): A platform focused on showcasing early-stage startup projects and products.
+- [MarketScope](https://marketscope.windseed.app/): Live market intelligence REST API and MCP server across 5.3M App Store apps, 2.57M Google Play apps, 310k Chrome extensions, 31.6k SaaS pricing pages, and 311k+ digital products. 2 free calls/day without a key, optional paid packs.
 
 ## Prototyping
 - [v0](https://v0.dev/): A web-based UI design tool that supports multiple frameworks, providing real-time preview and collaboration. Currently in beta, free to use.
@@ -125,6 +126,8 @@ Website address [Awesome Indie Hacker Tools](https://awesomeindiehacker.tools) (
 - [Supastarter](https://supastarter.com/): Offers various responsive templates based on Next.js, suitable for different application scenarios.
 - [Makerkit](https://makerkit.dev/): Offers various responsive templates based on Next.js, suitable for different application scenarios.
 - [Vibe Coding Starter Kit](https://vibecodingstarterkit.io/): AI-powered Next.js boilerplate for non-technical founders, featuring AI commands, pre-configured auth, payments, and rapid development tools.
+- [Monograph](https://monograph.windseed.app/): Editorial magazine and paid-newsletter theme for Ghost 5 & 6 with dark mode, custom Archive/Membership/Style Guide templates, and zero-warning GScan verification ($99 one-time).
+- [Monograph Astro](https://monograph-astro.windseed.app/): Static-first Astro 5 & MDX editorial magazine theme with typed Content Collections, RSS, sitemap, and light/dark modes ($69 one-time).
 
 ## Development Tools
 - [VS Code](https://code.visualstudio.com/): A free, open-source code editor developed by Microsoft. Supports multiple programming languages, debugging, Git integration, and other features, with a rich extension ecosystem.

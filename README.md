@@ -54,6 +54,7 @@
 - [LinkedIn](https://www.linkedin.com/): 职业社交网络，适合B2B产品的推广和建立专业形象。
 - [ProductHunt Upcoming](https://www.producthunt.com/upcoming/): Product Hunt的预发布板块，可以在正式发布前积累兴趣。
 - [BetaList](https://betalist.com/): 专注于展示早期创业项目和产品的平台。
+- [MarketScope](https://marketscope.windseed.app/): 查询 530 万 App Store 应用、257 万 Google Play 应用、31 万 Chrome 插件、3.1 万商业 SaaS 定价页与 31 万数字商品的市场数据接口与 MCP 服务。免密钥每天可免费调用 2 次，可选按量付费。
 
 ## 原型设计
 - [v0](https://v0.dev/): 一个基于Web的UI设计工具，支持多种框架，提供实时预览和协作。目前处于测试阶段，免费使用。
@@ -125,6 +126,8 @@
 - [Shipfast](https://shipfa.st/): 提供多种基于Tailwind CSS的响应式模板，适用于各种应用场景。
 - [Supastarter](https://supastarter.com/): 提供多种基于Next.js的响应式模板，适用于各种应用场景。
 - [Tailwind UI](https://tailwindui.com/templates): 提供多种基于Tailwind CSS的响应式模板，适用于各种应用场景。
+- [Monograph](https://monograph.windseed.app/): 面向独立出版者与付费通讯的 Ghost 5/6 杂志主题，支持明暗双色、完整编辑器组件与 GScan 零警告校验，一次买断 $99。
+- [Monograph Astro](https://monograph-astro.windseed.app/): 基于 Astro 5 与 MDX 的静态杂志和通讯模板，内置类型校验内容集合、订阅源、站点地图与明暗切换，一次买断 $69。
 
 ## 开发工具
 - [VS Code](https://code.visualstudio.com/): 微软开发的免费、开源代码编辑器。支持多种编程语言、调试、Git集成等功能，拥有丰富的扩展生态系统。
