@@ -138,6 +138,7 @@
 
 ## 文件工具
 - [OmniConvert](https://tools.sagasu.art): 免费在线文件格式和单位转换工具，100%浏览器端处理，支持94种文件转换，基于 Astro + React + FFmpeg.wasm，部署在 Cloudflare Pages。
+- [TurnImageInto](https://turnimageinto.com/): 免费免登录的纯浏览器端 HTML5 Canvas 图片转换工具集，支持透明 PNG 去白底、像素画转换、画画网格、ASCII 字符画、剪影、DMC 十字绣图纸与 PNG 换色，全程本地处理不上传服务器。
 
 ## 前端开发框架
 ### Web
