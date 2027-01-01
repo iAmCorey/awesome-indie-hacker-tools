@@ -138,6 +138,7 @@
 
 ## 文件工具
 - [OmniConvert](https://tools.sagasu.art): 免费在线文件格式和单位转换工具，100%浏览器端处理，支持94种文件转换，基于 Astro + React + FFmpeg.wasm，部署在 Cloudflare Pages。
+- [CivicReflow](https://civicreflow.crisplo.com): 免费、100% 浏览器本地零上传的 PDF 无障碍结构分诊与单栏语义 HTML5 重排工具，可检测标签树/语言/标题并导出防公式注入 CSV 账本。
 
 ## 前端开发框架
 ### Web
