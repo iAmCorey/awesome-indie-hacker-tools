@@ -312,4 +312,5 @@
 - [PageGuard](https://pageguard.org): 免费网站健康扫描工具，一键检测SEO、性能、无障碍性和最佳实践，提供AI分析报告和REST API，无需注册。
 - [WebCoreLab](https://webcorelab.com) — AI-powered 272-check SEO audit + GEO/AEO optimization for indie hackers. Free audit tier available.
 
-
+## 二维码与离线印刷
+- [Keepsake QR](https://keepsake.goodlittle.app): 一次性付费的动态二维码工具：印在菜单、招牌、名片上的二维码，印好后仍可修改目标链接，带每日扫描数、手机/电脑和国家统计。免费 1 个动态码（无期限），$19 一次买 5 个、$49 一次买 25 个、$149 一次买 150 个，无订阅；静态二维码免登录免费，另有免费的二维码跳转检查器（keepsake.goodlittle.app/check）。不支持 API、点阵样式、边框和 PDF 导出。
