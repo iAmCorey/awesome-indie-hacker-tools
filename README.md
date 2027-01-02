@@ -273,6 +273,7 @@
 - [B2B SaaS 增长手册](https://github.com/Gingiris/gingiris-b2b-growth): 从 PMF 验证到生态化增长的完整操作手册，包含 HeyGen、Deel、Vercel 等标杆案例。
 - [开源项目发布营销](https://github.com/Gingiris/gingiris-opensource): GitHub Star 增长策略、开发者社区运营、开源项目营销的完整指南。
 - [ASO 与 App 冷启动](https://github.com/Gingiris/gingiris-aso-growth): 应用商店优化、UGC 运营、多平台内容策略、AI 矩阵号的完整实操手册。
+- [AlphaDrama](https://www.getalphadrama.com/ai-commerce-video-studio): 面向出海独立开发者与电商卖家的 AI 视频工作台，支持商品图转 9:16 带货短视频（80+ 模板与包装文字核验）及竖屏 AI 短剧创作（三视图锁脸、9 语端到端、最高 2K）。Free $0 / Starter $19/月 / Creator $39/月 / Pro $99/月，加油包 $9.90 / 3,600 积分永不过期。
 
 
 
