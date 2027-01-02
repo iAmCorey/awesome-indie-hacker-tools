@@ -290,6 +290,7 @@
 - [Kissmetrics](https://www.kissmetrics.io/): 专注于客户生命周期分析的平台，帮助优化用户获取和留存。仅提供付费计划。
 - [Plausible](https://plausible.io/): 轻量级、开源的网站分析工具，注重简洁和隐私。提供付费的托管服务，起价$9/月。
 - [Umami](https://umami.is/): 简单、快速、隐私友好的开源网站分析工具。可免费自托管，也提供付费的托管服务。
+- [FastAnalytics](https://fastanalytics.site/?utm_source=github&utm_medium=awesome-list&utm_campaign=awesome-indie-hacker-tools): 无需Cookie、符合GDPR的轻量级网站分析工具，包含热图、转化目标、正常运行时间监控和SEO检查，并提供安卓App。提供14天免费试用，无需信用卡。
 
 
 ## SEO
