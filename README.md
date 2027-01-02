@@ -121,6 +121,7 @@
 
 ## 模板
 - [Indie Hacker Toolkit](https://github.com/Wittlesus/indie-hacker-toolkit): 为独立开发者提供的5个实用规划模板，包括产品发布清单、定价计算器、竞争对手分析、用户画像和指标仪表板。付费产品，$19。
+- [IndieLaunch](https://github.com/2455418937wang-coder/indielaunch): 开源免费的 4 套风格响应式多语言独立开发落地页模板套件（SaaS Dark、Minimal White、Creative Gradient、Indie Portfolio），纯 HTML/CSS/JS 零构建直接部署，MIT 协议。
 - [Makerkit](https://makerkit.dev/): 提供多种基于Next.js的响应式模板，适用于各种应用场景。
 - [Shipfast](https://shipfa.st/): 提供多种基于Tailwind CSS的响应式模板，适用于各种应用场景。
 - [Supastarter](https://supastarter.com/): 提供多种基于Next.js的响应式模板，适用于各种应用场景。
