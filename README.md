@@ -276,6 +276,8 @@
 
 
 
+- [LaunchAssetKit](https://launchassetkit.com/app-pricing-calculator): 免费 App 定价计算器，建模订阅收入与盈亏平衡，帮独立开发者在上架前先算清该收多少钱；同站还有 ASO 关键词检查与发布清单。免费使用。
+
 ## 财务税务
 - [ReceiptClaimer](https://receiptclaimer.com.au): 专为澳洲独立开发者、自由职业者和房东设计的AI税务抵扣追踪与审计核对平台，提供免费的报税计算器和收据管理工具。
 
