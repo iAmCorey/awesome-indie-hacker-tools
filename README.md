@@ -135,6 +135,7 @@
 - [Continue](https://marketplace.visualstudio.com/items?itemName=Continue.continue):一个开源AI代码助手插件，可以在VSCode和JetBrains使用，支持多种LLM,其中包括本地的Ollama。
 - [Codeium](https://codeium.com/): AI驱动的代码补全工具，个人使用免费，Pro版本$12/月
 - [Taskade](https://www.taskade.com/): AI原生工作空间平台，内置AI代理、任务管理、思维导图和实时团队协作功能。提供浏览器扩展（Chrome、Firefox、Edge）。有免费计划。
+- [FineDot](https://finedot.app/zh/): 原生 Apple Silicon Mac-to-Mac 远程桌面工具（macOS 15+），支持 4:2:2 10-bit 清晰文字渲染、最高 120 Hz 顺滑滚屏（视显示器、系统设置、负载与网络而定）、本地/远端原生输入法切换、双向文字与图片剪贴板及局域网/Tailscale 端到端直连无云中继。被控端不限数量永久免费，控制端提供 30 天内 14 个活跃日免费试用（无需绑卡），一次性买断 CN¥118 / $24（个人 2 台控制端）或 CN¥298 / $59（团队 5 台控制端）。
 
 ## 文件工具
 - [OmniConvert](https://tools.sagasu.art): 免费在线文件格式和单位转换工具，100%浏览器端处理，支持94种文件转换，基于 Astro + React + FFmpeg.wasm，部署在 Cloudflare Pages。
