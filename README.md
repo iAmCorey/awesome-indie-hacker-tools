@@ -290,6 +290,7 @@
 - [Kissmetrics](https://www.kissmetrics.io/): 专注于客户生命周期分析的平台，帮助优化用户获取和留存。仅提供付费计划。
 - [Plausible](https://plausible.io/): 轻量级、开源的网站分析工具，注重简洁和隐私。提供付费的托管服务，起价$9/月。
 - [Umami](https://umami.is/): 简单、快速、隐私友好的开源网站分析工具。可免费自托管，也提供付费的托管服务。
+- [Datavistor](https://datavistor.com/): 把网站访问和收入对应起来的分析工具，显示每位付费客户来自哪个渠道、帖子或广告，支持 Stripe、Paddle、Lemon Squeezy、Polar 等支付平台。付费服务，一次性买断，可免费试用3天。
 
 
 ## SEO
